@@ -4,6 +4,14 @@
 	"language": "Dockerfile",
 	"issues": [
 		{
+			"title": "Add PHP 8.6",
+			"author": "kaszarobert",
+			"labels": [],
+			"createdAt": "2026-11-30T20:17:22Z",
+			"commentCount": 0,
+			"url": "https://github.com/lando/php/issues/259"
+		},
+		{
 			"title": "Rebuild stable PHP 8.2–8.5 FPM images for the November security updates",
 			"author": "tanaabot",
 			"labels": [],
