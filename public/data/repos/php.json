@@ -160,20 +160,6 @@
 	],
 	"pullRequests": [
 		{
-			"title": "feat: add PHP 8.6 support",
-			"author": "todeveni",
-			"createdAt": "2026-11-19T17:12:39Z",
-			"reviewCount": 0,
-			"url": "https://github.com/lando/php/pull/257"
-		},
-		{
-			"title": "Rebuild PHP images weekly to pick up upstream patch releases",
-			"author": "todeveni",
-			"createdAt": "2026-10-29T09:51:36Z",
-			"reviewCount": 0,
-			"url": "https://github.com/lando/php/pull/256"
-		},
-		{
 			"title": "chore(deps-dev): bump @lando/leia from 0.6.7 to 2.0.0",
 			"author": "dependabot",
 			"createdAt": "2026-09-21T17:02:53Z",
