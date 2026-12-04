@@ -1,6 +1,6 @@
 {
 	"name": "lando/core-next",
-	"description": "Next generation Lando v4 runtime",
+	"description": "Archived: Lando 4 continues in lando/v4-preview",
 	"language": "JavaScript",
 	"issues": [
 		{

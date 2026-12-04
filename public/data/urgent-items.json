@@ -1,6 +1,6 @@
 {
 	"meta": {
-		"fetchedAt": "2026-12-03T09:45:24.132Z",
+		"fetchedAt": "2026-12-04T07:03:04.714Z",
 		"repoCount": 65
 	},
 	"items": [
@@ -2183,15 +2183,6 @@
 			"type": "pr"
 		},
 		{
-			"repo": "lando/php",
-			"number": 251,
-			"title": "chore(deps): bump the actions group across 1 directory with 2 updates",
-			"author": "dependabot",
-			"createdAt": "2026-07-20T17:05:25Z",
-			"url": "https://github.com/lando/php/pull/251",
-			"type": "pr"
-		},
-		{
 			"repo": "lando/desktop",
 			"number": 76,
 			"title": "Bump axios from 0.32.0 to 0.33.0",
@@ -2405,6 +2396,51 @@
 			"author": "github-actions",
 			"createdAt": "2026-08-24T07:04:59Z",
 			"url": "https://github.com/lando/go/pull/82",
+			"type": "pr"
+		},
+		{
+			"repo": "lando/core-next",
+			"number": 151,
+			"title": "Bump fastify from 5.8.5 to 5.12.1 in /examples/mounts",
+			"author": "dependabot",
+			"createdAt": "2026-09-02T17:06:47Z",
+			"url": "https://github.com/lando/core-next/pull/151",
+			"type": "pr"
+		},
+		{
+			"repo": "lando/core-next",
+			"number": 152,
+			"title": "Bump fast-uri from 3.1.2 to 3.1.7 in /examples/entrypoint",
+			"author": "dependabot",
+			"createdAt": "2026-09-02T23:53:39Z",
+			"url": "https://github.com/lando/core-next/pull/152",
+			"type": "pr"
+		},
+		{
+			"repo": "lando/core-next",
+			"number": 153,
+			"title": "Bump fastify from 5.8.5 to 5.12.1 in /examples/entrypoint",
+			"author": "dependabot",
+			"createdAt": "2026-09-03T00:46:15Z",
+			"url": "https://github.com/lando/core-next/pull/153",
+			"type": "pr"
+		},
+		{
+			"repo": "lando/core-next",
+			"number": 154,
+			"title": "Bump fast-uri from 3.1.2 to 3.1.7 in /examples/command",
+			"author": "dependabot",
+			"createdAt": "2026-09-03T17:09:07Z",
+			"url": "https://github.com/lando/core-next/pull/154",
+			"type": "pr"
+		},
+		{
+			"repo": "lando/core-next",
+			"number": 155,
+			"title": "Bump fast-uri from 3.1.2 to 3.1.7 in /examples/mounts",
+			"author": "dependabot",
+			"createdAt": "2026-09-03T17:54:58Z",
+			"url": "https://github.com/lando/core-next/pull/155",
 			"type": "pr"
 		},
 		{

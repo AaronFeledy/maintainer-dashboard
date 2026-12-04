@@ -30,13 +30,6 @@
 	],
 	"pullRequests": [
 		{
-			"title": "fix: upgrade cross-spawn to patched version (CVE-2026-137199)",
-			"author": "anu-agent",
-			"createdAt": "2026-12-03T08:25:46Z",
-			"reviewCount": 0,
-			"url": "https://github.com/lando/notarize-action/pull/45"
-		},
-		{
 			"title": "Bump brace-expansion from 1.1.11 to 1.1.21",
 			"author": "dependabot",
 			"createdAt": "2026-10-12T03:09:54Z",

@@ -4,14 +4,6 @@
 	"language": "Dockerfile",
 	"issues": [
 		{
-			"title": "Add PHP 8.6",
-			"author": "kaszarobert",
-			"labels": [],
-			"createdAt": "2026-11-30T20:17:22Z",
-			"commentCount": 1,
-			"url": "https://github.com/lando/php/issues/259"
-		},
-		{
 			"title": "Rebuild stable PHP 8.2–8.5 FPM images for the November security updates",
 			"author": "tanaabot",
 			"labels": [],
@@ -172,13 +164,6 @@
 			"createdAt": "2026-09-17T21:21:41Z",
 			"reviewCount": 0,
 			"url": "https://github.com/lando/php/pull/253"
-		},
-		{
-			"title": "chore(deps): bump the actions group across 1 directory with 2 updates",
-			"author": "dependabot",
-			"createdAt": "2026-07-20T17:05:25Z",
-			"reviewCount": 0,
-			"url": "https://github.com/lando/php/pull/251"
 		},
 		{
 			"title": "feat: xdebug configurability overhaul",
