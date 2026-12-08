@@ -152,6 +152,13 @@
 	],
 	"pullRequests": [
 		{
+			"title": "chore(deps): bump the actions group with 3 updates",
+			"author": "dependabot",
+			"createdAt": "2026-12-07T17:04:59Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/php/pull/260"
+		},
+		{
 			"title": "chore(deps-dev): bump @lando/leia from 0.6.7 to 2.0.0",
 			"author": "dependabot",
 			"createdAt": "2026-09-21T17:02:53Z",
