@@ -32,6 +32,13 @@
 	],
 	"pullRequests": [
 		{
+			"title": "Update Lando plugin dependencies",
+			"author": "AaronFeledy",
+			"createdAt": "2026-12-10T03:14:09Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/lamp/pull/112"
+		},
+		{
 			"title": "Bump the actions group across 1 directory with 2 updates",
 			"author": "dependabot",
 			"createdAt": "2026-07-14T05:13:35Z",

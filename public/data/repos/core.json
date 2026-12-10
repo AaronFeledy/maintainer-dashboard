@@ -463,11 +463,11 @@
 	],
 	"pullRequests": [
 		{
-			"title": "Add Upsun to default plugins and handle legacy Platform.sh installs",
+			"title": "fix: report executable verification spawn failures",
 			"author": "AaronFeledy",
-			"createdAt": "2026-11-16T20:12:34Z",
+			"createdAt": "2026-12-10T02:43:41Z",
 			"reviewCount": 0,
-			"url": "https://github.com/lando/core/pull/514"
+			"url": "https://github.com/lando/core/pull/522"
 		},
 		{
 			"title": "chore(deps): bump fast-uri from 3.1.2 to 3.1.9 in /examples/command",

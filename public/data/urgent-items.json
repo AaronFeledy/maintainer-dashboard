@@ -1,6 +1,6 @@
 {
 	"meta": {
-		"fetchedAt": "2026-12-09T14:10:17.450Z",
+		"fetchedAt": "2026-12-10T06:03:26.466Z",
 		"repoCount": 65
 	},
 	"items": [
@@ -2778,15 +2778,6 @@
 		},
 		{
 			"repo": "lando/core",
-			"number": 514,
-			"title": "Add Upsun to default plugins and handle legacy Platform.sh installs",
-			"author": "AaronFeledy",
-			"createdAt": "2026-11-16T20:12:34Z",
-			"url": "https://github.com/lando/core/pull/514",
-			"type": "pr"
-		},
-		{
-			"repo": "lando/core",
 			"number": 517,
 			"title": "lando setup hangs installing the CA on macOS in non-interactive mode",
 			"author": "AaronFeledy",
@@ -2838,6 +2829,15 @@
 			"createdAt": "2026-11-23T15:31:16Z",
 			"url": "https://github.com/lando/php/issues/258",
 			"type": "issue"
+		},
+		{
+			"repo": "lando/notarize-action",
+			"number": 45,
+			"title": "fix: upgrade cross-spawn to patched version (CVE-2026-137199)",
+			"author": "anu-agent",
+			"createdAt": "2026-12-03T08:25:46Z",
+			"url": "https://github.com/lando/notarize-action/pull/45",
+			"type": "pr"
 		}
 	]
 }
