@@ -14,13 +14,6 @@
 	],
 	"pullRequests": [
 		{
-			"title": "Update Lando plugin dependencies",
-			"author": "AaronFeledy",
-			"createdAt": "2026-12-10T03:14:19Z",
-			"reviewCount": 0,
-			"url": "https://github.com/lando/varnish/pull/71"
-		},
-		{
 			"title": "Bump the actions group across 1 directory with 2 updates",
 			"author": "dependabot",
 			"createdAt": "2026-07-16T17:43:54Z",

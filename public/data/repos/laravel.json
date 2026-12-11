@@ -59,13 +59,6 @@
 	],
 	"pullRequests": [
 		{
-			"title": "Update Lando plugin dependencies",
-			"author": "AaronFeledy",
-			"createdAt": "2026-12-10T03:14:05Z",
-			"reviewCount": 0,
-			"url": "https://github.com/lando/laravel/pull/118"
-		},
-		{
 			"title": "Bump actions/add-to-project from 2.0.0 to 2.0.1 in the actions group",
 			"author": "dependabot",
 			"createdAt": "2026-11-09T06:48:48Z",

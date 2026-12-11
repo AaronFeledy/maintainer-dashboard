@@ -5,13 +5,6 @@
 	"issues": [],
 	"pullRequests": [
 		{
-			"title": "Update Lando plugin dependencies",
-			"author": "AaronFeledy",
-			"createdAt": "2026-12-10T03:14:10Z",
-			"reviewCount": 0,
-			"url": "https://github.com/lando/mailpit/pull/62"
-		},
-		{
 			"title": "Bump actions/add-to-project from 2.0.0 to 2.0.1 in the actions group across 1 directory",
 			"author": "dependabot",
 			"createdAt": "2026-11-09T22:24:55Z",

@@ -152,13 +152,6 @@
 	],
 	"pullRequests": [
 		{
-			"title": "Update Lando plugin dependencies",
-			"author": "AaronFeledy",
-			"createdAt": "2026-12-10T03:14:14Z",
-			"reviewCount": 0,
-			"url": "https://github.com/lando/php/pull/261"
-		},
-		{
 			"title": "chore(deps): bump the actions group with 3 updates",
 			"author": "dependabot",
 			"createdAt": "2026-12-07T17:04:59Z",

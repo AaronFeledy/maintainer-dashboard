@@ -5,13 +5,6 @@
 	"issues": [],
 	"pullRequests": [
 		{
-			"title": "Update Lando plugin dependencies",
-			"author": "AaronFeledy",
-			"createdAt": "2026-12-10T03:13:59Z",
-			"reviewCount": 0,
-			"url": "https://github.com/lando/joomla/pull/82"
-		},
-		{
 			"title": "chore(deps): bump the actions group across 1 directory with 2 updates",
 			"author": "dependabot",
 			"createdAt": "2026-07-20T11:06:33Z",

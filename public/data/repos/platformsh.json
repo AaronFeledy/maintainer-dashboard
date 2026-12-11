@@ -24,13 +24,6 @@
 	],
 	"pullRequests": [
 		{
-			"title": "Update Lando plugin dependencies",
-			"author": "AaronFeledy",
-			"createdAt": "2026-12-10T03:14:15Z",
-			"reviewCount": 1,
-			"url": "https://github.com/lando/upsun/pull/231"
-		},
-		{
 			"title": "build(deps): bump actions/add-to-project from 1.0.2 to 2.0.1 in the actions group across 1 directory",
 			"author": "dependabot",
 			"createdAt": "2026-10-09T08:27:27Z",
