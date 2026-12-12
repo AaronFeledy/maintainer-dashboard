@@ -41,6 +41,11 @@
 	],
 	"releases": [
 		{
+			"tagName": "v1.6.1",
+			"publishedAt": "2026-12-12T04:02:00Z",
+			"url": "https://github.com/lando/postgres/releases/tag/v1.6.1"
+		},
+		{
 			"tagName": "v1.6.0",
 			"publishedAt": "2025-09-08T15:41:04Z",
 			"url": "https://github.com/lando/postgres/releases/tag/v1.6.0"
@@ -59,11 +64,6 @@
 			"tagName": "v1.4.3",
 			"publishedAt": "2024-12-06T19:41:59Z",
 			"url": "https://github.com/lando/postgres/releases/tag/v1.4.3"
-		},
-		{
-			"tagName": "v1.4.2",
-			"publishedAt": "2024-12-04T22:59:28Z",
-			"url": "https://github.com/lando/postgres/releases/tag/v1.4.2"
 		}
 	]
 }

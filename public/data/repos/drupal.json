@@ -74,6 +74,11 @@
 	],
 	"releases": [
 		{
+			"tagName": "v1.15.1",
+			"publishedAt": "2026-12-12T07:26:28Z",
+			"url": "https://github.com/lando/drupal/releases/tag/v1.15.1"
+		},
+		{
 			"tagName": "v1.15.0",
 			"publishedAt": "2026-03-11T04:30:43Z",
 			"url": "https://github.com/lando/drupal/releases/tag/v1.15.0"
@@ -92,11 +97,6 @@
 			"tagName": "v1.13.0",
 			"publishedAt": "2025-09-17T17:13:00Z",
 			"url": "https://github.com/lando/drupal/releases/tag/v1.13.0"
-		},
-		{
-			"tagName": "v1.12.0",
-			"publishedAt": "2025-01-16T19:12:25Z",
-			"url": "https://github.com/lando/drupal/releases/tag/v1.12.0"
 		}
 	]
 }

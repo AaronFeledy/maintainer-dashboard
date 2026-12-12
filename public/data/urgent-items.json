@@ -1,6 +1,6 @@
 {
 	"meta": {
-		"fetchedAt": "2026-12-11T17:33:31.617Z",
+		"fetchedAt": "2026-12-12T09:07:13.040Z",
 		"repoCount": 65
 	},
 	"items": [
@@ -2824,7 +2824,7 @@
 		{
 			"repo": "lando/php",
 			"number": 260,
-			"title": "chore(deps): bump the actions group with 3 updates",
+			"title": "chore(deps): bump the actions group across 1 directory with 3 updates",
 			"author": "dependabot",
 			"createdAt": "2026-12-07T17:04:59Z",
 			"url": "https://github.com/lando/php/pull/260",

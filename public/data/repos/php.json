@@ -152,7 +152,7 @@
 	],
 	"pullRequests": [
 		{
-			"title": "chore(deps): bump the actions group with 3 updates",
+			"title": "chore(deps): bump the actions group across 1 directory with 3 updates",
 			"author": "dependabot",
 			"createdAt": "2026-12-07T17:04:59Z",
 			"reviewCount": 0,
@@ -196,6 +196,11 @@
 	],
 	"releases": [
 		{
+			"tagName": "v1.13.0",
+			"publishedAt": "2026-12-12T04:02:00Z",
+			"url": "https://github.com/lando/php/releases/tag/v1.13.0"
+		},
+		{
 			"tagName": "v1.12.0",
 			"publishedAt": "2026-03-08T01:37:41Z",
 			"url": "https://github.com/lando/php/releases/tag/v1.12.0"
@@ -214,11 +219,6 @@
 			"tagName": "v1.11.0",
 			"publishedAt": "2026-02-19T16:24:20Z",
 			"url": "https://github.com/lando/php/releases/tag/v1.11.0"
-		},
-		{
-			"tagName": "v1.9.0",
-			"publishedAt": "2025-12-05T20:12:27Z",
-			"url": "https://github.com/lando/php/releases/tag/v1.9.0"
 		}
 	]
 }

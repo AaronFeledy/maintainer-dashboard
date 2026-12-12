@@ -68,6 +68,11 @@
 	],
 	"releases": [
 		{
+			"tagName": "v1.12.4",
+			"publishedAt": "2026-12-12T07:20:10Z",
+			"url": "https://github.com/lando/laravel/releases/tag/v1.12.4"
+		},
+		{
 			"tagName": "v1.12.3",
 			"publishedAt": "2026-03-05T17:51:42Z",
 			"url": "https://github.com/lando/laravel/releases/tag/v1.12.3"
@@ -86,11 +91,6 @@
 			"tagName": "v1.12.0",
 			"publishedAt": "2026-02-19T19:10:32Z",
 			"url": "https://github.com/lando/laravel/releases/tag/v1.12.0"
-		},
-		{
-			"tagName": "v1.11.0",
-			"publishedAt": "2025-12-30T01:18:02Z",
-			"url": "https://github.com/lando/laravel/releases/tag/v1.11.0"
 		}
 	]
 }

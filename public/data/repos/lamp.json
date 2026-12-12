@@ -48,6 +48,11 @@
 	],
 	"releases": [
 		{
+			"tagName": "v1.10.1",
+			"publishedAt": "2026-12-12T07:18:26Z",
+			"url": "https://github.com/lando/lamp/releases/tag/v1.10.1"
+		},
+		{
 			"tagName": "v1.10.0",
 			"publishedAt": "2026-02-26T05:47:10Z",
 			"url": "https://github.com/lando/lamp/releases/tag/v1.10.0"
@@ -66,11 +71,6 @@
 			"tagName": "v1.8.0",
 			"publishedAt": "2024-12-07T23:15:54Z",
 			"url": "https://github.com/lando/lamp/releases/tag/v1.8.0"
-		},
-		{
-			"tagName": "v1.7.3",
-			"publishedAt": "2024-12-06T19:40:48Z",
-			"url": "https://github.com/lando/lamp/releases/tag/v1.7.3"
 		}
 	]
 }

@@ -56,6 +56,11 @@
 	],
 	"releases": [
 		{
+			"tagName": "v1.12.3",
+			"publishedAt": "2026-12-12T07:24:30Z",
+			"url": "https://github.com/lando/symfony/releases/tag/v1.12.3"
+		},
+		{
 			"tagName": "v1.12.2",
 			"publishedAt": "2026-03-02T06:01:17Z",
 			"url": "https://github.com/lando/symfony/releases/tag/v1.12.2"
@@ -74,11 +79,6 @@
 			"tagName": "v1.11.0",
 			"publishedAt": "2025-09-03T13:53:53Z",
 			"url": "https://github.com/lando/symfony/releases/tag/v1.11.0"
-		},
-		{
-			"tagName": "v1.10.0",
-			"publishedAt": "2025-05-12T12:32:51Z",
-			"url": "https://github.com/lando/symfony/releases/tag/v1.10.0"
 		}
 	]
 }
