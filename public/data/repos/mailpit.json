@@ -21,6 +21,11 @@
 	],
 	"releases": [
 		{
+			"tagName": "v1.2.0",
+			"publishedAt": "2026-12-12T09:21:49Z",
+			"url": "https://github.com/lando/mailpit/releases/tag/v1.2.0"
+		},
+		{
 			"tagName": "v1.1.0",
 			"publishedAt": "2026-02-23T04:40:10Z",
 			"url": "https://github.com/lando/mailpit/releases/tag/v1.1.0"
@@ -39,11 +44,6 @@
 			"tagName": "v1.0.0-beta.6",
 			"publishedAt": "2025-03-01T16:34:20Z",
 			"url": "https://github.com/lando/mailpit/releases/tag/v1.0.0-beta.6"
-		},
-		{
-			"tagName": "v1.0.0-beta.5",
-			"publishedAt": "2025-02-12T00:04:21Z",
-			"url": "https://github.com/lando/mailpit/releases/tag/v1.0.0-beta.5"
 		}
 	]
 }

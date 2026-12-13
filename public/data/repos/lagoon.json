@@ -157,6 +157,11 @@
 	],
 	"releases": [
 		{
+			"tagName": "v1.4.1",
+			"publishedAt": "2026-12-12T09:23:19Z",
+			"url": "https://github.com/lando/lagoon/releases/tag/v1.4.1"
+		},
+		{
 			"tagName": "v1.4.0",
 			"publishedAt": "2024-12-11T02:08:03Z",
 			"url": "https://github.com/lando/lagoon/releases/tag/v1.4.0"
@@ -175,11 +180,6 @@
 			"tagName": "v1.3.1",
 			"publishedAt": "2024-11-04T21:02:27Z",
 			"url": "https://github.com/lando/lagoon/releases/tag/v1.3.1"
-		},
-		{
-			"tagName": "v1.3.0",
-			"publishedAt": "2024-10-25T19:57:33Z",
-			"url": "https://github.com/lando/lagoon/releases/tag/v1.3.0"
 		}
 	]
 }
