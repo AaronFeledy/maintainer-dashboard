@@ -1,6 +1,6 @@
 {
 	"meta": {
-		"fetchedAt": "2026-12-13T15:26:31.647Z",
+		"fetchedAt": "2026-12-14T06:00:56.548Z",
 		"repoCount": 65
 	},
 	"items": [
@@ -2828,6 +2828,15 @@
 			"author": "dependabot",
 			"createdAt": "2026-12-07T17:04:59Z",
 			"url": "https://github.com/lando/php/pull/260",
+			"type": "pr"
+		},
+		{
+			"repo": "lando/core",
+			"number": 522,
+			"title": "fix: report executable verification spawn failures",
+			"author": "AaronFeledy",
+			"createdAt": "2026-12-10T02:43:41Z",
+			"url": "https://github.com/lando/core/pull/522",
 			"type": "pr"
 		}
 	]
