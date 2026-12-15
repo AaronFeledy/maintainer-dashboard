@@ -59,7 +59,7 @@
 	],
 	"pullRequests": [
 		{
-			"title": "Bump actions/add-to-project from 2.0.0 to 2.0.1 in the actions group",
+			"title": "chore(deps): bump actions/add-to-project from 2.0.0 to 2.0.1 in the actions group across 1 directory",
 			"author": "dependabot",
 			"createdAt": "2026-11-09T06:48:48Z",
 			"reviewCount": 0,
