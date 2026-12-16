@@ -74,6 +74,13 @@
 	],
 	"pullRequests": [
 		{
+			"title": "Bump @lando/php from 1.12.0 to 1.13.0",
+			"author": "dependabot",
+			"createdAt": "2026-12-16T05:02:05Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/solr/pull/85"
+		},
+		{
 			"title": "Bump @lando/leia from 0.6.7 to 2.0.0",
 			"author": "dependabot",
 			"createdAt": "2026-09-21T05:02:59Z",
