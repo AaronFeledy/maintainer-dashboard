@@ -1,6 +1,6 @@
 {
 	"meta": {
-		"fetchedAt": "2026-12-17T04:29:50.774Z",
+		"fetchedAt": "2026-12-17T12:16:43.030Z",
 		"repoCount": 65
 	},
 	"repos": [
@@ -565,7 +565,7 @@
 			"lastRelease": "2026-12-12T07:26:52Z",
 			"commitsSinceRelease": 2,
 			"lastPush": "2026-12-12T09:04:16Z",
-			"attentionScore": 65,
+			"attentionScore": 65.5,
 			"unengagedCount": 13
 		},
 		{
@@ -601,7 +601,7 @@
 			"lastRelease": "2026-12-12T09:23:19Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-12-12T09:23:51Z",
-			"attentionScore": 40,
+			"attentionScore": 40.5,
 			"unengagedCount": 6
 		},
 		{
@@ -625,7 +625,7 @@
 			"lastRelease": "2026-12-12T07:15:36Z",
 			"commitsSinceRelease": 2,
 			"lastPush": "2026-12-12T07:52:03Z",
-			"attentionScore": 30,
+			"attentionScore": 30.5,
 			"unengagedCount": 6
 		},
 		{
@@ -637,7 +637,7 @@
 			"lastRelease": "2026-12-12T07:25:50Z",
 			"commitsSinceRelease": 2,
 			"lastPush": "2026-12-12T07:59:17Z",
-			"attentionScore": 25,
+			"attentionScore": 25.5,
 			"unengagedCount": 4
 		},
 		{
@@ -649,7 +649,7 @@
 			"lastRelease": "2026-12-12T07:26:28Z",
 			"commitsSinceRelease": 2,
 			"lastPush": "2026-12-12T07:59:03Z",
-			"attentionScore": 23,
+			"attentionScore": 23.5,
 			"unengagedCount": 4
 		},
 		{
@@ -661,7 +661,7 @@
 			"lastRelease": "2026-12-12T07:18:26Z",
 			"commitsSinceRelease": 2,
 			"lastPush": "2026-12-12T07:57:59Z",
-			"attentionScore": 21,
+			"attentionScore": 21.5,
 			"unengagedCount": 4
 		},
 		{
@@ -673,7 +673,7 @@
 			"lastRelease": "2026-12-12T07:18:59Z",
 			"commitsSinceRelease": 2,
 			"lastPush": "2026-12-12T07:59:04Z",
-			"attentionScore": 21,
+			"attentionScore": 21.5,
 			"unengagedCount": 4
 		},
 		{
@@ -697,7 +697,7 @@
 			"lastRelease": "2026-12-12T07:16:53Z",
 			"commitsSinceRelease": 2,
 			"lastPush": "2026-12-12T07:52:03Z",
-			"attentionScore": 16,
+			"attentionScore": 16.5,
 			"unengagedCount": 3
 		},
 		{
@@ -709,7 +709,7 @@
 			"lastRelease": "2026-12-12T07:20:10Z",
 			"commitsSinceRelease": 2,
 			"lastPush": "2026-12-14T06:58:31Z",
-			"attentionScore": 15,
+			"attentionScore": 15.5,
 			"unengagedCount": 2
 		},
 		{
@@ -733,7 +733,7 @@
 			"lastRelease": "2026-12-12T09:21:49Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-12-14T22:23:48Z",
-			"attentionScore": 12,
+			"attentionScore": 12.5,
 			"unengagedCount": 2
 		},
 		{
@@ -745,7 +745,7 @@
 			"lastRelease": "2026-12-12T07:25:23Z",
 			"commitsSinceRelease": 2,
 			"lastPush": "2026-12-12T07:59:12Z",
-			"attentionScore": 12,
+			"attentionScore": 12.5,
 			"unengagedCount": 2
 		},
 		{
@@ -757,7 +757,7 @@
 			"lastRelease": "2026-12-12T07:18:14Z",
 			"commitsSinceRelease": 2,
 			"lastPush": "2026-12-12T07:54:55Z",
-			"attentionScore": 12,
+			"attentionScore": 12.5,
 			"unengagedCount": 2
 		},
 		{
@@ -769,7 +769,7 @@
 			"lastRelease": "2026-12-12T07:24:30Z",
 			"commitsSinceRelease": 2,
 			"lastPush": "2026-12-12T07:57:59Z",
-			"attentionScore": 10,
+			"attentionScore": 10.5,
 			"unengagedCount": 1
 		},
 		{
