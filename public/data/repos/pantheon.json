@@ -201,6 +201,20 @@
 	],
 	"pullRequests": [
 		{
+			"title": "fix: do not flag Pantheon Redis 6 and MariaDB 10.3 as legacy",
+			"author": "AaronFeledy",
+			"createdAt": "2026-12-18T19:30:57Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/pantheon/pull/385"
+		},
+		{
+			"title": "ci: rebuild Pantheon images weekly and on workflow_dispatch",
+			"author": "AaronFeledy",
+			"createdAt": "2026-12-18T19:30:20Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/pantheon/pull/384"
+		},
+		{
 			"title": "build(deps): bump actions/add-to-project from 2.0.0 to 2.0.1 in the actions group across 1 directory",
 			"author": "dependabot",
 			"createdAt": "2026-11-12T21:53:50Z",

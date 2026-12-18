@@ -5,11 +5,11 @@
 	"issues": [],
 	"pullRequests": [
 		{
-			"title": "build(deps): bump actions/setup-node from 6 to 7 in the actions group across 1 directory",
-			"author": "dependabot",
-			"createdAt": "2026-07-16T04:33:34Z",
+			"title": "feat: add redis 8.8-8.12 and 6.2, correct legacy versions",
+			"author": "AaronFeledy",
+			"createdAt": "2026-12-18T19:47:01Z",
 			"reviewCount": 0,
-			"url": "https://github.com/lando/redis/pull/62"
+			"url": "https://github.com/lando/redis/pull/63"
 		}
 	],
 	"releases": [
