@@ -1,6 +1,6 @@
 {
 	"meta": {
-		"fetchedAt": "2026-12-17T23:18:52.527Z",
+		"fetchedAt": "2026-12-18T03:46:55.014Z",
 		"repoCount": 65
 	},
 	"repos": [
@@ -229,7 +229,7 @@
 			"lastRelease": "2025-07-19T00:12:10Z",
 			"commitsSinceRelease": 14,
 			"lastPush": "2026-09-13T07:35:25Z",
-			"attentionScore": 271,
+			"attentionScore": 271.5,
 			"unengagedCount": 1
 		},
 		{
@@ -325,7 +325,7 @@
 			"lastRelease": "2025-12-06T00:13:54Z",
 			"commitsSinceRelease": 5,
 			"lastPush": "2026-12-12T07:57:03Z",
-			"attentionScore": 193,
+			"attentionScore": 193.5,
 			"unengagedCount": 1
 		},
 		{
@@ -409,7 +409,7 @@
 			"lastRelease": "2026-01-23T00:47:12Z",
 			"commitsSinceRelease": 13,
 			"lastPush": "2026-10-08T07:23:37Z",
-			"attentionScore": 164,
+			"attentionScore": 164.5,
 			"unengagedCount": 0
 		},
 		{
@@ -433,7 +433,7 @@
 			"lastRelease": "2026-02-23T00:37:20Z",
 			"commitsSinceRelease": 7,
 			"lastPush": "2026-07-30T13:54:02Z",
-			"attentionScore": 153.5,
+			"attentionScore": 154,
 			"unengagedCount": 1
 		},
 		{
@@ -445,7 +445,7 @@
 			"lastRelease": "2026-03-08T02:17:59Z",
 			"commitsSinceRelease": 4,
 			"lastPush": "2026-09-21T01:03:10Z",
-			"attentionScore": 152,
+			"attentionScore": 152.5,
 			"unengagedCount": 2
 		},
 		{
@@ -493,7 +493,7 @@
 			"lastRelease": "2026-07-30T02:38:21Z",
 			"commitsSinceRelease": 2,
 			"lastPush": "2026-12-10T03:40:22Z",
-			"attentionScore": 105,
+			"attentionScore": 105.5,
 			"unengagedCount": 8
 		},
 		{
@@ -517,7 +517,7 @@
 			"lastRelease": "2026-08-13T23:56:26Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-11-12T06:53:37Z",
-			"attentionScore": 96.5,
+			"attentionScore": 97,
 			"unengagedCount": 7
 		},
 		{
@@ -541,7 +541,7 @@
 			"lastRelease": "2026-07-03T03:40:07Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-07-27T04:14:49Z",
-			"attentionScore": 94.5,
+			"attentionScore": 95,
 			"unengagedCount": 2
 		},
 		{
@@ -781,7 +781,7 @@
 			"lastRelease": "2026-12-12T03:28:28Z",
 			"commitsSinceRelease": 2,
 			"lastPush": "2026-12-12T04:49:07Z",
-			"attentionScore": 6.5,
+			"attentionScore": 7,
 			"unengagedCount": 0
 		}
 	]
