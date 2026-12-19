@@ -32,6 +32,11 @@
 	],
 	"releases": [
 		{
+			"tagName": "v1.9.4",
+			"publishedAt": "2026-12-19T22:41:00Z",
+			"url": "https://github.com/lando/backdrop/releases/tag/v1.9.4"
+		},
+		{
 			"tagName": "v1.9.3",
 			"publishedAt": "2026-12-12T07:16:53Z",
 			"url": "https://github.com/lando/backdrop/releases/tag/v1.9.3"
@@ -50,11 +55,6 @@
 			"tagName": "v1.9.0",
 			"publishedAt": "2026-02-18T23:57:43Z",
 			"url": "https://github.com/lando/backdrop/releases/tag/v1.9.0"
-		},
-		{
-			"tagName": "v1.8.0",
-			"publishedAt": "2025-09-04T16:54:45Z",
-			"url": "https://github.com/lando/backdrop/releases/tag/v1.8.0"
 		}
 	]
 }

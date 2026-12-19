@@ -55,6 +55,13 @@
 	],
 	"pullRequests": [
 		{
+			"title": "Bump @lando/php to ^1.13.1",
+			"author": "AaronFeledy",
+			"createdAt": "2026-12-19T22:30:49Z",
+			"reviewCount": 2,
+			"url": "https://github.com/lando/lemp/pull/99"
+		},
+		{
 			"title": "Bump the actions group across 1 directory with 2 updates",
 			"author": "dependabot",
 			"createdAt": "2026-07-14T05:43:33Z",

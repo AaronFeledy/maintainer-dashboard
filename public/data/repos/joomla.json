@@ -5,6 +5,13 @@
 	"issues": [],
 	"pullRequests": [
 		{
+			"title": "chore: bump @lando/php to ^1.13.1",
+			"author": "AaronFeledy",
+			"createdAt": "2026-12-19T22:30:49Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/joomla/pull/89"
+		},
+		{
 			"title": "chore(deps): bump the actions group across 1 directory with 2 updates",
 			"author": "dependabot",
 			"createdAt": "2026-07-20T11:06:33Z",

@@ -12,14 +12,6 @@
 			"url": "https://github.com/lando/php/issues/258"
 		},
 		{
-			"title": "MariaDB 11 client TLS breaks Drush/--defaults-file (ERROR 2026)",
-			"author": "AaronFeledy",
-			"labels": [],
-			"createdAt": "2026-09-17T21:17:23Z",
-			"commentCount": 0,
-			"url": "https://github.com/lando/php/issues/252"
-		},
-		{
 			"title": "Xdebug extension not enabled on PHP 8.3 suffix 6 (Debian 13/trixie) images",
 			"author": "krisvanderven",
 			"labels": [],
@@ -166,13 +158,6 @@
 			"url": "https://github.com/lando/php/pull/254"
 		},
 		{
-			"title": "fix: MariaDB --defaults-file TLS/SSL error (Drush sql:*)",
-			"author": "AaronFeledy",
-			"createdAt": "2026-09-17T21:21:41Z",
-			"reviewCount": 0,
-			"url": "https://github.com/lando/php/pull/253"
-		},
-		{
 			"title": "feat: xdebug configurability overhaul",
 			"author": "AaronFeledy",
 			"createdAt": "2026-03-17T02:52:53Z",
@@ -196,6 +181,11 @@
 	],
 	"releases": [
 		{
+			"tagName": "v1.13.1",
+			"publishedAt": "2026-12-19T21:40:02Z",
+			"url": "https://github.com/lando/php/releases/tag/v1.13.1"
+		},
+		{
 			"tagName": "v1.13.0",
 			"publishedAt": "2026-12-12T04:02:00Z",
 			"url": "https://github.com/lando/php/releases/tag/v1.13.0"
@@ -214,11 +204,6 @@
 			"tagName": "v1.11.1",
 			"publishedAt": "2026-02-20T03:50:35Z",
 			"url": "https://github.com/lando/php/releases/tag/v1.11.1"
-		},
-		{
-			"tagName": "v1.11.0",
-			"publishedAt": "2026-02-19T16:24:20Z",
-			"url": "https://github.com/lando/php/releases/tag/v1.11.0"
 		}
 	]
 }

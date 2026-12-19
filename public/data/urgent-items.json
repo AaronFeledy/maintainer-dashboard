@@ -1,6 +1,6 @@
 {
 	"meta": {
-		"fetchedAt": "2026-12-19T18:02:21.353Z",
+		"fetchedAt": "2026-12-19T22:44:07.420Z",
 		"repoCount": 65
 	},
 	"items": [
@@ -2441,24 +2441,6 @@
 			"author": "dependabot",
 			"createdAt": "2026-09-03T17:54:58Z",
 			"url": "https://github.com/lando/core-next/pull/155",
-			"type": "pr"
-		},
-		{
-			"repo": "lando/php",
-			"number": 252,
-			"title": "MariaDB 11 client TLS breaks Drush/--defaults-file (ERROR 2026)",
-			"author": "AaronFeledy",
-			"createdAt": "2026-09-17T21:17:23Z",
-			"url": "https://github.com/lando/php/issues/252",
-			"type": "issue"
-		},
-		{
-			"repo": "lando/php",
-			"number": 253,
-			"title": "fix: MariaDB --defaults-file TLS/SSL error (Drush sql:*)",
-			"author": "AaronFeledy",
-			"createdAt": "2026-09-17T21:21:41Z",
-			"url": "https://github.com/lando/php/pull/253",
 			"type": "pr"
 		},
 		{
