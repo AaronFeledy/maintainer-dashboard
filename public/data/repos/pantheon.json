@@ -201,6 +201,13 @@
 	],
 	"pullRequests": [
 		{
+			"title": "Bump @lando/redis to ^1.4.0",
+			"author": "AaronFeledy",
+			"createdAt": "2026-12-19T00:30:43Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/pantheon/pull/386"
+		},
+		{
 			"title": "fix: do not flag Pantheon Redis 6 and MariaDB 10.3 as legacy",
 			"author": "AaronFeledy",
 			"createdAt": "2026-12-18T19:30:57Z",

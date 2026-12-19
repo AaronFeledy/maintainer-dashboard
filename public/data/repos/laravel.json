@@ -59,6 +59,13 @@
 	],
 	"pullRequests": [
 		{
+			"title": "Bump @lando/redis to ^1.4.0",
+			"author": "AaronFeledy",
+			"createdAt": "2026-12-19T00:30:28Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/laravel/pull/125"
+		},
+		{
 			"title": "chore(deps): bump actions/add-to-project from 2.0.0 to 2.0.1 in the actions group across 1 directory",
 			"author": "dependabot",
 			"createdAt": "2026-11-09T06:48:48Z",
