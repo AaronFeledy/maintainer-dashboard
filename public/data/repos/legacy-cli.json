@@ -42,6 +42,11 @@
 	],
 	"releases": [
 		{
+			"tagName": "v3.27.0",
+			"publishedAt": "2026-12-19T07:29:48Z",
+			"url": "https://github.com/lando/legacy-cli/releases/tag/v3.27.0"
+		},
+		{
 			"tagName": "v3.26.9",
 			"publishedAt": "2026-08-20T23:17:12Z",
 			"url": "https://github.com/lando/legacy-cli/releases/tag/v3.26.9"
@@ -60,11 +65,6 @@
 			"tagName": "v3.26.6",
 			"publishedAt": "2026-07-03T05:40:46Z",
 			"url": "https://github.com/lando/legacy-cli/releases/tag/v3.26.6"
-		},
-		{
-			"tagName": "v3.26.5",
-			"publishedAt": "2026-07-03T05:11:32Z",
-			"url": "https://github.com/lando/legacy-cli/releases/tag/v3.26.5"
 		}
 	]
 }

@@ -1,6 +1,6 @@
 {
 	"meta": {
-		"fetchedAt": "2026-12-19T07:23:13.439Z",
+		"fetchedAt": "2026-12-19T13:47:55.715Z",
 		"repoCount": 65
 	},
 	"repos": [
@@ -137,30 +137,6 @@
 			"unengagedCount": 1
 		},
 		{
-			"name": "lando/lando",
-			"description": "A development tool for all your projects that is fast, easy, powerful and liberating",
-			"language": null,
-			"openIssues": 176,
-			"openPRs": 3,
-			"lastRelease": "2026-08-20T23:16:59Z",
-			"commitsSinceRelease": 1,
-			"lastPush": "2026-12-10T07:06:16Z",
-			"attentionScore": 323,
-			"unengagedCount": 27
-		},
-		{
-			"name": "lando/core",
-			"description": "Current Lando v3 runtime",
-			"language": "JavaScript",
-			"openIssues": 56,
-			"openPRs": 25,
-			"lastRelease": "2026-08-20T23:11:32Z",
-			"commitsSinceRelease": 13,
-			"lastPush": "2026-12-19T07:02:22Z",
-			"attentionScore": 319,
-			"unengagedCount": 51
-		},
-		{
 			"name": "lando/desktop",
 			"description": null,
 			"language": "Vue",
@@ -231,6 +207,30 @@
 			"lastPush": "2026-09-13T07:35:25Z",
 			"attentionScore": 272,
 			"unengagedCount": 1
+		},
+		{
+			"name": "lando/lando",
+			"description": "A development tool for all your projects that is fast, easy, powerful and liberating",
+			"language": null,
+			"openIssues": 176,
+			"openPRs": 3,
+			"lastRelease": "2026-12-19T07:29:42Z",
+			"commitsSinceRelease": 0,
+			"lastPush": "2026-12-19T07:29:42Z",
+			"attentionScore": 263,
+			"unengagedCount": 27
+		},
+		{
+			"name": "lando/core",
+			"description": "Current Lando v3 runtime",
+			"language": "JavaScript",
+			"openIssues": 56,
+			"openPRs": 25,
+			"lastRelease": "2026-12-19T07:24:50Z",
+			"commitsSinceRelease": 1,
+			"lastPush": "2026-12-19T07:30:23Z",
+			"attentionScore": 259,
+			"unengagedCount": 51
 		},
 		{
 			"name": "lando/devtool",
@@ -533,18 +533,6 @@
 			"unengagedCount": 2
 		},
 		{
-			"name": "lando/legacy-cli",
-			"description": "The cli part of Lando",
-			"language": "JavaScript",
-			"openIssues": 0,
-			"openPRs": 5,
-			"lastRelease": "2026-08-20T23:17:12Z",
-			"commitsSinceRelease": 0,
-			"lastPush": "2026-09-11T01:31:37Z",
-			"attentionScore": 79,
-			"unengagedCount": 3
-		},
-		{
 			"name": "lando/pantheon",
 			"description": "The Official Lando Pantheon plugin.",
 			"language": "JavaScript",
@@ -589,7 +577,7 @@
 			"lastRelease": "2026-12-12T09:23:19Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-12-12T09:23:51Z",
-			"attentionScore": 41,
+			"attentionScore": 41.5,
 			"unengagedCount": 6
 		},
 		{
@@ -625,7 +613,7 @@
 			"lastRelease": "2026-12-12T07:25:50Z",
 			"commitsSinceRelease": 3,
 			"lastPush": "2026-12-18T08:25:41Z",
-			"attentionScore": 26,
+			"attentionScore": 26.5,
 			"unengagedCount": 4
 		},
 		{
@@ -637,7 +625,7 @@
 			"lastRelease": "2026-12-12T07:26:28Z",
 			"commitsSinceRelease": 3,
 			"lastPush": "2026-12-18T08:25:36Z",
-			"attentionScore": 24,
+			"attentionScore": 24.5,
 			"unengagedCount": 4
 		},
 		{
@@ -677,6 +665,18 @@
 			"unengagedCount": 3
 		},
 		{
+			"name": "lando/legacy-cli",
+			"description": "The cli part of Lando",
+			"language": "JavaScript",
+			"openIssues": 0,
+			"openPRs": 5,
+			"lastRelease": "2026-12-19T07:29:48Z",
+			"commitsSinceRelease": 0,
+			"lastPush": "2026-12-19T07:29:48Z",
+			"attentionScore": 19,
+			"unengagedCount": 3
+		},
+		{
 			"name": "lando/backdrop",
 			"description": "The Official Backdrop Lando Plugin",
 			"language": "JavaScript",
@@ -701,18 +701,6 @@
 			"unengagedCount": 2
 		},
 		{
-			"name": "lando/joomla",
-			"description": "The Official Joomla Lando Plugin",
-			"language": "JavaScript",
-			"openIssues": 0,
-			"openPRs": 2,
-			"lastRelease": "2026-12-12T07:18:14Z",
-			"commitsSinceRelease": 3,
-			"lastPush": "2026-12-18T08:26:05Z",
-			"attentionScore": 13.5,
-			"unengagedCount": 2
-		},
-		{
 			"name": "lando/mailpit",
 			"description": "The official Mailpit integration plugin for Lando",
 			"language": "JavaScript",
@@ -721,7 +709,7 @@
 			"lastRelease": "2026-12-12T09:21:49Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-12-14T22:23:48Z",
-			"attentionScore": 13,
+			"attentionScore": 13.5,
 			"unengagedCount": 2
 		},
 		{
@@ -733,7 +721,19 @@
 			"lastRelease": "2026-12-12T07:25:23Z",
 			"commitsSinceRelease": 2,
 			"lastPush": "2026-12-12T07:59:12Z",
-			"attentionScore": 13,
+			"attentionScore": 13.5,
+			"unengagedCount": 2
+		},
+		{
+			"name": "lando/joomla",
+			"description": "The Official Joomla Lando Plugin",
+			"language": "JavaScript",
+			"openIssues": 0,
+			"openPRs": 2,
+			"lastRelease": "2026-12-12T07:18:14Z",
+			"commitsSinceRelease": 3,
+			"lastPush": "2026-12-18T08:26:05Z",
+			"attentionScore": 13.5,
 			"unengagedCount": 2
 		},
 		{
