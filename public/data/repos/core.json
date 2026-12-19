@@ -4,6 +4,14 @@
 	"language": "JavaScript",
 	"issues": [
 		{
+			"title": "lando setup can hang forever on a stalled download or subprocess",
+			"author": "AaronFeledy",
+			"labels": [],
+			"createdAt": "2026-12-19T05:09:31Z",
+			"commentCount": 0,
+			"url": "https://github.com/lando/core/issues/527"
+		},
+		{
 			"title": "Deploy preview link check fails PRs on external link drift",
 			"author": "AaronFeledy",
 			"labels": [],
@@ -18,14 +26,6 @@
 			"createdAt": "2026-11-17T06:12:33Z",
 			"commentCount": 0,
 			"url": "https://github.com/lando/core/issues/518"
-		},
-		{
-			"title": "lando setup hangs installing the CA on macOS in non-interactive mode",
-			"author": "AaronFeledy",
-			"labels": [],
-			"createdAt": "2026-11-17T06:12:32Z",
-			"commentCount": 0,
-			"url": "https://github.com/lando/core/issues/517"
 		},
 		{
 			"title": "macOS files for v3.26.9 release have no extension",

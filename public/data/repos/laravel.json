@@ -59,13 +59,6 @@
 	],
 	"pullRequests": [
 		{
-			"title": "Bump @lando/redis to ^1.4.0",
-			"author": "AaronFeledy",
-			"createdAt": "2026-12-19T00:30:28Z",
-			"reviewCount": 0,
-			"url": "https://github.com/lando/laravel/pull/125"
-		},
-		{
 			"title": "chore(deps): bump actions/add-to-project from 2.0.0 to 2.0.1 in the actions group across 1 directory",
 			"author": "dependabot",
 			"createdAt": "2026-11-09T06:48:48Z",
@@ -74,6 +67,11 @@
 		}
 	],
 	"releases": [
+		{
+			"tagName": "v1.12.5",
+			"publishedAt": "2026-12-19T03:05:20Z",
+			"url": "https://github.com/lando/laravel/releases/tag/v1.12.5"
+		},
 		{
 			"tagName": "v1.12.4",
 			"publishedAt": "2026-12-12T07:20:10Z",
@@ -93,11 +91,6 @@
 			"tagName": "v1.12.1",
 			"publishedAt": "2026-02-22T20:24:02Z",
 			"url": "https://github.com/lando/laravel/releases/tag/v1.12.1"
-		},
-		{
-			"tagName": "v1.12.0",
-			"publishedAt": "2026-02-19T19:10:32Z",
-			"url": "https://github.com/lando/laravel/releases/tag/v1.12.0"
 		}
 	]
 }

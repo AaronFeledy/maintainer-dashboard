@@ -37,13 +37,6 @@
 	],
 	"pullRequests": [
 		{
-			"title": "chore(deps): bump @lando/redis to ^1.4.0",
-			"author": "AaronFeledy",
-			"createdAt": "2026-12-19T00:30:50Z",
-			"reviewCount": 0,
-			"url": "https://github.com/lando/symfony/pull/104"
-		},
-		{
 			"title": "Bump the actions group across 1 directory with 2 updates",
 			"author": "dependabot",
 			"createdAt": "2026-07-20T03:24:53Z",
@@ -52,6 +45,11 @@
 		}
 	],
 	"releases": [
+		{
+			"tagName": "v1.12.4",
+			"publishedAt": "2026-12-19T03:05:16Z",
+			"url": "https://github.com/lando/symfony/releases/tag/v1.12.4"
+		},
 		{
 			"tagName": "v1.12.3",
 			"publishedAt": "2026-12-12T07:24:30Z",
@@ -71,11 +69,6 @@
 			"tagName": "v1.12.0",
 			"publishedAt": "2026-02-19T18:47:05Z",
 			"url": "https://github.com/lando/symfony/releases/tag/v1.12.0"
-		},
-		{
-			"tagName": "v1.11.0",
-			"publishedAt": "2025-09-03T13:53:53Z",
-			"url": "https://github.com/lando/symfony/releases/tag/v1.11.0"
 		}
 	]
 }

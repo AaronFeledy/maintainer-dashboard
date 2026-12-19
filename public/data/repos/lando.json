@@ -254,16 +254,6 @@
 			"url": "https://github.com/lando/lando/issues/3777"
 		},
 		{
-			"title": "When .lando.yml tooling has empty keys, lando crashes",
-			"author": "ivuorinen",
-			"labels": [
-				"bug"
-			],
-			"createdAt": "2024-11-06T14:06:55Z",
-			"commentCount": 2,
-			"url": "https://github.com/lando/lando/issues/3759"
-		},
-		{
 			"title": "Error response from daemon: OCI runtime exec failed: exec failed: unable to start container process: exec: \"/bin/sh\": stat /bin/sh: no such file or directory: unknown",
 			"author": "tpluscode",
 			"labels": [
@@ -478,6 +468,16 @@
 			"createdAt": "2023-05-27T15:29:22Z",
 			"commentCount": 2,
 			"url": "https://github.com/lando/lando/issues/3574"
+		},
+		{
+			"title": "Unable to import database(.sql) to alternative database within single database service",
+			"author": "markdorison",
+			"labels": [
+				"bug"
+			],
+			"createdAt": "2023-05-25T19:55:49Z",
+			"commentCount": 3,
+			"url": "https://github.com/lando/lando/issues/3573"
 		}
 	],
 	"pullRequests": [

@@ -1,6 +1,6 @@
 {
 	"meta": {
-		"fetchedAt": "2026-12-19T00:59:37.984Z",
+		"fetchedAt": "2026-12-19T07:23:13.439Z",
 		"repoCount": 65
 	},
 	"items": [
@@ -2757,15 +2757,6 @@
 			"createdAt": "2026-11-16T03:25:31Z",
 			"url": "https://github.com/lando/setup-lando/pull/122",
 			"type": "pr"
-		},
-		{
-			"repo": "lando/core",
-			"number": 517,
-			"title": "lando setup hangs installing the CA on macOS in non-interactive mode",
-			"author": "AaronFeledy",
-			"createdAt": "2026-11-17T06:12:32Z",
-			"url": "https://github.com/lando/core/issues/517",
-			"type": "issue"
 		},
 		{
 			"repo": "lando/core",
