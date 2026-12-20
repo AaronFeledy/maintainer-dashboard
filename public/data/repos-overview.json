@@ -1,6 +1,6 @@
 {
 	"meta": {
-		"fetchedAt": "2026-12-20T03:29:03.546Z",
+		"fetchedAt": "2026-12-20T09:53:16.945Z",
 		"repoCount": 65
 	},
 	"repos": [
@@ -217,7 +217,7 @@
 			"lastRelease": "2026-12-19T07:29:42Z",
 			"commitsSinceRelease": 0,
 			"lastPush": "2026-12-19T07:29:42Z",
-			"attentionScore": 263,
+			"attentionScore": 263.5,
 			"unengagedCount": 27
 		},
 		{
@@ -229,7 +229,7 @@
 			"lastRelease": "2026-12-19T07:24:50Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-12-19T07:30:23Z",
-			"attentionScore": 259,
+			"attentionScore": 259.5,
 			"unengagedCount": 51
 		},
 		{
@@ -397,7 +397,7 @@
 			"lastRelease": "2026-02-23T04:24:29Z",
 			"commitsSinceRelease": 7,
 			"lastPush": "2026-07-31T22:13:36Z",
-			"attentionScore": 176.5,
+			"attentionScore": 177,
 			"unengagedCount": 6
 		},
 		{
@@ -529,7 +529,7 @@
 			"lastRelease": "2026-07-03T03:40:07Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-07-27T04:14:49Z",
-			"attentionScore": 95.5,
+			"attentionScore": 96,
 			"unengagedCount": 2
 		},
 		{
@@ -577,7 +577,7 @@
 			"lastRelease": "2026-12-12T09:23:19Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-12-12T09:23:51Z",
-			"attentionScore": 41.5,
+			"attentionScore": 42,
 			"unengagedCount": 6
 		},
 		{
@@ -617,6 +617,18 @@
 			"unengagedCount": 4
 		},
 		{
+			"name": "lando/mysql",
+			"description": "The Official MySQL Lando Plugin",
+			"language": "JavaScript",
+			"openIssues": 6,
+			"openPRs": 1,
+			"lastRelease": "2026-12-12T04:02:00Z",
+			"commitsSinceRelease": 3,
+			"lastPush": "2026-12-12T07:54:47Z",
+			"attentionScore": 21,
+			"unengagedCount": 3
+		},
+		{
 			"name": "lando/drupal",
 			"description": "The Official Drupal Lando plugin",
 			"language": "JavaScript",
@@ -629,15 +641,15 @@
 			"unengagedCount": 4
 		},
 		{
-			"name": "lando/mysql",
-			"description": "The Official MySQL Lando Plugin",
+			"name": "lando/legacy-cli",
+			"description": "The cli part of Lando",
 			"language": "JavaScript",
-			"openIssues": 6,
-			"openPRs": 1,
-			"lastRelease": "2026-12-12T04:02:00Z",
-			"commitsSinceRelease": 3,
-			"lastPush": "2026-12-12T07:54:47Z",
-			"attentionScore": 20.5,
+			"openIssues": 0,
+			"openPRs": 5,
+			"lastRelease": "2026-12-19T07:29:48Z",
+			"commitsSinceRelease": 0,
+			"lastPush": "2026-12-19T07:29:48Z",
+			"attentionScore": 19.5,
 			"unengagedCount": 3
 		},
 		{
@@ -665,18 +677,6 @@
 			"unengagedCount": 4
 		},
 		{
-			"name": "lando/legacy-cli",
-			"description": "The cli part of Lando",
-			"language": "JavaScript",
-			"openIssues": 0,
-			"openPRs": 5,
-			"lastRelease": "2026-12-19T07:29:48Z",
-			"commitsSinceRelease": 0,
-			"lastPush": "2026-12-19T07:29:48Z",
-			"attentionScore": 19,
-			"unengagedCount": 3
-		},
-		{
 			"name": "lando/postgres",
 			"description": "The Official Postgres Lando Plugin",
 			"language": "JavaScript",
@@ -685,7 +685,31 @@
 			"lastRelease": "2026-12-12T04:02:00Z",
 			"commitsSinceRelease": 3,
 			"lastPush": "2026-12-12T07:57:50Z",
-			"attentionScore": 14.5,
+			"attentionScore": 15,
+			"unengagedCount": 2
+		},
+		{
+			"name": "lando/mailpit",
+			"description": "The official Mailpit integration plugin for Lando",
+			"language": "JavaScript",
+			"openIssues": 0,
+			"openPRs": 2,
+			"lastRelease": "2026-12-12T09:21:49Z",
+			"commitsSinceRelease": 1,
+			"lastPush": "2026-12-14T22:23:48Z",
+			"attentionScore": 14,
+			"unengagedCount": 2
+		},
+		{
+			"name": "lando/mean",
+			"description": "The Official MEAN Lando Plugin",
+			"language": "JavaScript",
+			"openIssues": 2,
+			"openPRs": 1,
+			"lastRelease": "2026-12-12T07:25:23Z",
+			"commitsSinceRelease": 2,
+			"lastPush": "2026-12-12T07:59:12Z",
+			"attentionScore": 14,
 			"unengagedCount": 2
 		},
 		{
@@ -699,30 +723,6 @@
 			"lastPush": "2026-12-19T22:44:10Z",
 			"attentionScore": 14,
 			"unengagedCount": 3
-		},
-		{
-			"name": "lando/mailpit",
-			"description": "The official Mailpit integration plugin for Lando",
-			"language": "JavaScript",
-			"openIssues": 0,
-			"openPRs": 2,
-			"lastRelease": "2026-12-12T09:21:49Z",
-			"commitsSinceRelease": 1,
-			"lastPush": "2026-12-14T22:23:48Z",
-			"attentionScore": 13.5,
-			"unengagedCount": 2
-		},
-		{
-			"name": "lando/mean",
-			"description": "The Official MEAN Lando Plugin",
-			"language": "JavaScript",
-			"openIssues": 2,
-			"openPRs": 1,
-			"lastRelease": "2026-12-12T07:25:23Z",
-			"commitsSinceRelease": 2,
-			"lastPush": "2026-12-12T07:59:12Z",
-			"attentionScore": 13.5,
-			"unengagedCount": 2
 		},
 		{
 			"name": "lando/laravel",
