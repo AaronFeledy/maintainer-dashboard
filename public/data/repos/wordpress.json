@@ -96,13 +96,6 @@
 	],
 	"pullRequests": [
 		{
-			"title": "Bump @lando/php to ^1.13.1",
-			"author": "AaronFeledy",
-			"createdAt": "2026-12-19T22:30:47Z",
-			"reviewCount": 0,
-			"url": "https://github.com/lando/wordpress/pull/147"
-		},
-		{
 			"title": "Bump the actions group across 1 directory with 2 updates",
 			"author": "dependabot",
 			"createdAt": "2026-07-14T12:04:17Z",
@@ -111,6 +104,11 @@
 		}
 	],
 	"releases": [
+		{
+			"tagName": "v1.11.2",
+			"publishedAt": "2026-12-19T22:45:05Z",
+			"url": "https://github.com/lando/wordpress/releases/tag/v1.11.2"
+		},
 		{
 			"tagName": "v1.11.1",
 			"publishedAt": "2026-12-12T07:25:50Z",
@@ -130,11 +128,6 @@
 			"tagName": "v1.10.0",
 			"publishedAt": "2026-02-20T01:39:10Z",
 			"url": "https://github.com/lando/wordpress/releases/tag/v1.10.0"
-		},
-		{
-			"tagName": "v1.9.0",
-			"publishedAt": "2025-09-02T18:16:07Z",
-			"url": "https://github.com/lando/wordpress/releases/tag/v1.9.0"
 		}
 	]
 }

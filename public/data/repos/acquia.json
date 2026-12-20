@@ -44,13 +44,6 @@
 	],
 	"pullRequests": [
 		{
-			"title": "chore(deps): bump @lando/php to ^1.13.1",
-			"author": "AaronFeledy",
-			"createdAt": "2026-12-19T22:30:57Z",
-			"reviewCount": 0,
-			"url": "https://github.com/lando/acquia/pull/176"
-		},
-		{
 			"title": "Bump actions/setup-node from 6 to 7 in the actions group across 1 directory",
 			"author": "dependabot",
 			"createdAt": "2026-07-15T15:23:50Z",
@@ -74,6 +67,11 @@
 	],
 	"releases": [
 		{
+			"tagName": "v1.8.3",
+			"publishedAt": "2026-12-19T22:52:25Z",
+			"url": "https://github.com/lando/acquia/releases/tag/v1.8.3"
+		},
+		{
 			"tagName": "v1.8.2",
 			"publishedAt": "2026-12-12T07:15:36Z",
 			"url": "https://github.com/lando/acquia/releases/tag/v1.8.2"
@@ -92,11 +90,6 @@
 			"tagName": "v1.7.0",
 			"publishedAt": "2025-09-03T16:30:23Z",
 			"url": "https://github.com/lando/acquia/releases/tag/v1.7.0"
-		},
-		{
-			"tagName": "v1.6.3",
-			"publishedAt": "2025-06-06T12:01:49Z",
-			"url": "https://github.com/lando/acquia/releases/tag/v1.6.3"
 		}
 	]
 }

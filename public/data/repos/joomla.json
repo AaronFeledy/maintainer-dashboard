@@ -5,13 +5,6 @@
 	"issues": [],
 	"pullRequests": [
 		{
-			"title": "chore: bump @lando/php to ^1.13.1",
-			"author": "AaronFeledy",
-			"createdAt": "2026-12-19T22:30:49Z",
-			"reviewCount": 0,
-			"url": "https://github.com/lando/joomla/pull/89"
-		},
-		{
 			"title": "chore(deps): bump the actions group across 1 directory with 2 updates",
 			"author": "dependabot",
 			"createdAt": "2026-07-20T11:06:33Z",
@@ -27,6 +20,11 @@
 		}
 	],
 	"releases": [
+		{
+			"tagName": "v1.10.2",
+			"publishedAt": "2026-12-19T22:48:52Z",
+			"url": "https://github.com/lando/joomla/releases/tag/v1.10.2"
+		},
 		{
 			"tagName": "v1.10.1",
 			"publishedAt": "2026-12-12T07:18:14Z",
@@ -46,11 +44,6 @@
 			"tagName": "v1.8.0",
 			"publishedAt": "2024-12-09T15:12:09Z",
 			"url": "https://github.com/lando/joomla/releases/tag/v1.8.0"
-		},
-		{
-			"tagName": "v1.7.3",
-			"publishedAt": "2024-12-06T19:40:39Z",
-			"url": "https://github.com/lando/joomla/releases/tag/v1.7.3"
 		}
 	]
 }

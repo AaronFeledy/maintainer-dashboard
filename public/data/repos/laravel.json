@@ -59,13 +59,6 @@
 	],
 	"pullRequests": [
 		{
-			"title": "Bump @lando/php to ^1.13.1",
-			"author": "AaronFeledy",
-			"createdAt": "2026-12-19T22:30:47Z",
-			"reviewCount": 0,
-			"url": "https://github.com/lando/laravel/pull/126"
-		},
-		{
 			"title": "chore(deps): bump actions/add-to-project from 2.0.0 to 2.0.1 in the actions group across 1 directory",
 			"author": "dependabot",
 			"createdAt": "2026-11-09T06:48:48Z",
@@ -74,6 +67,11 @@
 		}
 	],
 	"releases": [
+		{
+			"tagName": "v1.12.6",
+			"publishedAt": "2026-12-19T22:48:56Z",
+			"url": "https://github.com/lando/laravel/releases/tag/v1.12.6"
+		},
 		{
 			"tagName": "v1.12.5",
 			"publishedAt": "2026-12-19T03:05:20Z",
@@ -93,11 +91,6 @@
 			"tagName": "v1.12.2",
 			"publishedAt": "2026-02-25T18:35:17Z",
 			"url": "https://github.com/lando/laravel/releases/tag/v1.12.2"
-		},
-		{
-			"tagName": "v1.12.1",
-			"publishedAt": "2026-02-22T20:24:02Z",
-			"url": "https://github.com/lando/laravel/releases/tag/v1.12.1"
 		}
 	]
 }

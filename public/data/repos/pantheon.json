@@ -201,13 +201,6 @@
 	],
 	"pullRequests": [
 		{
-			"title": "Bump @lando/php to ^1.13.1",
-			"author": "AaronFeledy",
-			"createdAt": "2026-12-19T22:31:21Z",
-			"reviewCount": 2,
-			"url": "https://github.com/lando/pantheon/pull/387"
-		},
-		{
 			"title": "build(deps): bump actions/add-to-project from 2.0.0 to 2.0.1 in the actions group across 1 directory",
 			"author": "dependabot",
 			"createdAt": "2026-11-12T21:53:50Z",
@@ -223,6 +216,11 @@
 		}
 	],
 	"releases": [
+		{
+			"tagName": "v1.16.2",
+			"publishedAt": "2026-12-19T23:18:32Z",
+			"url": "https://github.com/lando/pantheon/releases/tag/v1.16.2"
+		},
 		{
 			"tagName": "v1.16.1",
 			"publishedAt": "2026-12-19T03:05:13Z",
@@ -242,11 +240,6 @@
 			"tagName": "v1.14.0",
 			"publishedAt": "2026-06-04T05:59:16Z",
 			"url": "https://github.com/lando/pantheon/releases/tag/v1.14.0"
-		},
-		{
-			"tagName": "v1.13.0",
-			"publishedAt": "2026-03-11T04:39:18Z",
-			"url": "https://github.com/lando/pantheon/releases/tag/v1.13.0"
 		}
 	]
 }

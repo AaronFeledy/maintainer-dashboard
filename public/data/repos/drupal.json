@@ -58,13 +58,6 @@
 	],
 	"pullRequests": [
 		{
-			"title": "Bump @lando/php to ^1.13.1",
-			"author": "AaronFeledy",
-			"createdAt": "2026-12-19T22:30:39Z",
-			"reviewCount": 0,
-			"url": "https://github.com/lando/drupal/pull/198"
-		},
-		{
 			"title": "Bump the actions group across 1 directory with 2 updates",
 			"author": "dependabot",
 			"createdAt": "2026-07-20T23:05:18Z",
@@ -80,6 +73,11 @@
 		}
 	],
 	"releases": [
+		{
+			"tagName": "v1.15.2",
+			"publishedAt": "2026-12-19T22:45:04Z",
+			"url": "https://github.com/lando/drupal/releases/tag/v1.15.2"
+		},
 		{
 			"tagName": "v1.15.1",
 			"publishedAt": "2026-12-12T07:26:28Z",
@@ -99,11 +97,6 @@
 			"tagName": "v1.14.0",
 			"publishedAt": "2026-02-19T18:10:15Z",
 			"url": "https://github.com/lando/drupal/releases/tag/v1.14.0"
-		},
-		{
-			"tagName": "v1.13.0",
-			"publishedAt": "2025-09-17T17:13:00Z",
-			"url": "https://github.com/lando/drupal/releases/tag/v1.13.0"
 		}
 	]
 }

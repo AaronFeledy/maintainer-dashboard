@@ -55,13 +55,6 @@
 	],
 	"pullRequests": [
 		{
-			"title": "Bump @lando/php to ^1.13.1",
-			"author": "AaronFeledy",
-			"createdAt": "2026-12-19T22:30:49Z",
-			"reviewCount": 2,
-			"url": "https://github.com/lando/lemp/pull/99"
-		},
-		{
 			"title": "Bump the actions group across 1 directory with 2 updates",
 			"author": "dependabot",
 			"createdAt": "2026-07-14T05:43:33Z",
@@ -70,6 +63,11 @@
 		}
 	],
 	"releases": [
+		{
+			"tagName": "v1.10.2",
+			"publishedAt": "2026-12-19T22:52:28Z",
+			"url": "https://github.com/lando/lemp/releases/tag/v1.10.2"
+		},
 		{
 			"tagName": "v1.10.1",
 			"publishedAt": "2026-12-12T07:18:59Z",
@@ -89,11 +87,6 @@
 			"tagName": "v1.9.0",
 			"publishedAt": "2025-09-02T16:15:49Z",
 			"url": "https://github.com/lando/lemp/releases/tag/v1.9.0"
-		},
-		{
-			"tagName": "v1.8.0",
-			"publishedAt": "2024-12-08T17:31:09Z",
-			"url": "https://github.com/lando/lemp/releases/tag/v1.8.0"
 		}
 	]
 }
