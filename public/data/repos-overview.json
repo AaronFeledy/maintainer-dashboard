@@ -1,6 +1,6 @@
 {
 	"meta": {
-		"fetchedAt": "2026-12-20T09:53:16.945Z",
+		"fetchedAt": "2026-12-20T15:30:55.134Z",
 		"repoCount": 65
 	},
 	"repos": [
@@ -49,7 +49,7 @@
 			"lastRelease": "2023-06-18T14:17:09Z",
 			"commitsSinceRelease": 16,
 			"lastPush": "2026-12-03T08:19:48Z",
-			"attentionScore": 665,
+			"attentionScore": 665.5,
 			"unengagedCount": 4
 		},
 		{
@@ -73,7 +73,7 @@
 			"lastRelease": "2024-03-28T14:46:49Z",
 			"commitsSinceRelease": 13,
 			"lastPush": "2026-12-03T08:19:07Z",
-			"attentionScore": 520,
+			"attentionScore": 520.5,
 			"unengagedCount": 4
 		},
 		{
@@ -157,7 +157,7 @@
 			"lastRelease": "2025-06-07T14:57:38Z",
 			"commitsSinceRelease": 5,
 			"lastPush": "2025-07-23T20:46:52Z",
-			"attentionScore": 288,
+			"attentionScore": 288.5,
 			"unengagedCount": 2
 		},
 		{
@@ -181,7 +181,7 @@
 			"lastRelease": "2025-12-09T14:17:19Z",
 			"commitsSinceRelease": 25,
 			"lastPush": "2026-12-04T04:38:08Z",
-			"attentionScore": 280.5,
+			"attentionScore": 281,
 			"unengagedCount": 17
 		},
 		{
@@ -193,7 +193,7 @@
 			"lastRelease": "2025-09-08T15:30:51Z",
 			"commitsSinceRelease": 17,
 			"lastPush": "2026-07-30T20:43:43Z",
-			"attentionScore": 273.5,
+			"attentionScore": 274,
 			"unengagedCount": 8
 		},
 		{
