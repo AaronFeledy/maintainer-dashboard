@@ -1,6 +1,6 @@
 {
 	"meta": {
-		"fetchedAt": "2026-12-23T00:07:50.367Z",
+		"fetchedAt": "2026-12-23T08:15:15.982Z",
 		"repoCount": 65
 	},
 	"items": [
@@ -2810,15 +2810,6 @@
 			"author": "AaronFeledy",
 			"createdAt": "2026-12-10T02:43:41Z",
 			"url": "https://github.com/lando/core/pull/522",
-			"type": "pr"
-		},
-		{
-			"repo": "lando/solr",
-			"number": 85,
-			"title": "Bump @lando/php from 1.12.0 to 1.13.0",
-			"author": "dependabot",
-			"createdAt": "2026-12-16T05:02:05Z",
-			"url": "https://github.com/lando/solr/pull/85",
 			"type": "pr"
 		},
 		{
