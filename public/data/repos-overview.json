@@ -1,6 +1,6 @@
 {
 	"meta": {
-		"fetchedAt": "2026-12-25T19:31:55.471Z",
+		"fetchedAt": "2026-12-25T23:40:12.054Z",
 		"repoCount": 65
 	},
 	"repos": [
@@ -13,7 +13,7 @@
 			"lastRelease": "2021-12-02T20:39:57Z",
 			"commitsSinceRelease": 26,
 			"lastPush": "2026-09-09T12:58:04Z",
-			"attentionScore": 931,
+			"attentionScore": 931.5,
 			"unengagedCount": 1
 		},
 		{
@@ -25,7 +25,7 @@
 			"lastRelease": "2022-02-03T19:56:16Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2025-07-19T02:11:02Z",
-			"attentionScore": 896.5,
+			"attentionScore": 897,
 			"unengagedCount": 1
 		},
 		{
@@ -85,7 +85,7 @@
 			"lastRelease": "2024-07-22T23:08:21Z",
 			"commitsSinceRelease": 7,
 			"lastPush": "2026-06-24T17:55:59Z",
-			"attentionScore": 447.5,
+			"attentionScore": 448,
 			"unengagedCount": 1
 		},
 		{
@@ -97,7 +97,7 @@
 			"lastRelease": "2024-12-06T19:42:06Z",
 			"commitsSinceRelease": 30,
 			"lastPush": "2026-08-04T20:13:45Z",
-			"attentionScore": 392,
+			"attentionScore": 392.5,
 			"unengagedCount": 4
 		},
 		{
@@ -121,7 +121,7 @@
 			"lastRelease": "2024-12-06T19:41:02Z",
 			"commitsSinceRelease": 28,
 			"lastPush": "2026-08-05T10:34:23Z",
-			"attentionScore": 383,
+			"attentionScore": 383.5,
 			"unengagedCount": 1
 		},
 		{
@@ -133,7 +133,7 @@
 			"lastRelease": "2024-12-06T19:41:26Z",
 			"commitsSinceRelease": 24,
 			"lastPush": "2026-10-08T09:07:26Z",
-			"attentionScore": 381,
+			"attentionScore": 381.5,
 			"unengagedCount": 1
 		},
 		{
@@ -169,7 +169,7 @@
 			"lastRelease": "2025-08-31T20:57:45Z",
 			"commitsSinceRelease": 25,
 			"lastPush": "2026-11-17T05:09:04Z",
-			"attentionScore": 287,
+			"attentionScore": 287.5,
 			"unengagedCount": 8
 		},
 		{
@@ -289,7 +289,7 @@
 			"lastRelease": "2025-12-06T19:41:38Z",
 			"commitsSinceRelease": 15,
 			"lastPush": "2026-12-11T04:30:45Z",
-			"attentionScore": 197.5,
+			"attentionScore": 198,
 			"unengagedCount": 1
 		},
 		{
@@ -301,7 +301,7 @@
 			"lastRelease": "2025-12-05T19:46:36Z",
 			"commitsSinceRelease": 20,
 			"lastPush": "2026-09-23T09:13:44Z",
-			"attentionScore": 197,
+			"attentionScore": 197.5,
 			"unengagedCount": 1
 		},
 		{
@@ -541,7 +541,7 @@
 			"lastRelease": "2026-12-19T23:18:32Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-12-24T21:55:06Z",
-			"attentionScore": 65.5,
+			"attentionScore": 66,
 			"unengagedCount": 13
 		},
 		{
@@ -565,7 +565,7 @@
 			"lastRelease": "2026-12-19T21:40:02Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-12-21T17:04:29Z",
-			"attentionScore": 47.5,
+			"attentionScore": 48,
 			"unengagedCount": 7
 		},
 		{
@@ -601,7 +601,7 @@
 			"lastRelease": "2026-12-19T22:52:25Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-12-19T22:53:12Z",
-			"attentionScore": 30.5,
+			"attentionScore": 31,
 			"unengagedCount": 6
 		},
 		{
@@ -613,7 +613,19 @@
 			"lastRelease": "2026-12-19T22:45:05Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-12-19T22:45:48Z",
-			"attentionScore": 25.5,
+			"attentionScore": 26,
+			"unengagedCount": 4
+		},
+		{
+			"name": "lando/drupal",
+			"description": "The Official Drupal Lando plugin",
+			"language": "JavaScript",
+			"openIssues": 5,
+			"openPRs": 2,
+			"lastRelease": "2026-12-19T22:45:04Z",
+			"commitsSinceRelease": 1,
+			"lastPush": "2026-12-19T22:45:39Z",
+			"attentionScore": 24,
 			"unengagedCount": 4
 		},
 		{
@@ -629,15 +641,27 @@
 			"unengagedCount": 3
 		},
 		{
-			"name": "lando/drupal",
-			"description": "The Official Drupal Lando plugin",
+			"name": "lando/lamp",
+			"description": "The Official LAMP Lando Plugin",
+			"language": "JavaScript",
+			"openIssues": 3,
+			"openPRs": 2,
+			"lastRelease": "2026-12-19T22:48:54Z",
+			"commitsSinceRelease": 1,
+			"lastPush": "2026-12-19T22:50:04Z",
+			"attentionScore": 22,
+			"unengagedCount": 4
+		},
+		{
+			"name": "lando/lemp",
+			"description": "The Official LEMP Lando Plugin",
 			"language": "JavaScript",
 			"openIssues": 5,
-			"openPRs": 2,
-			"lastRelease": "2026-12-19T22:45:04Z",
+			"openPRs": 1,
+			"lastRelease": "2026-12-19T22:52:28Z",
 			"commitsSinceRelease": 1,
-			"lastPush": "2026-12-19T22:45:39Z",
-			"attentionScore": 23.5,
+			"lastPush": "2026-12-19T22:52:59Z",
+			"attentionScore": 22,
 			"unengagedCount": 4
 		},
 		{
@@ -651,30 +675,6 @@
 			"lastPush": "2026-12-19T07:29:48Z",
 			"attentionScore": 22,
 			"unengagedCount": 3
-		},
-		{
-			"name": "lando/lamp",
-			"description": "The Official LAMP Lando Plugin",
-			"language": "JavaScript",
-			"openIssues": 3,
-			"openPRs": 2,
-			"lastRelease": "2026-12-19T22:48:54Z",
-			"commitsSinceRelease": 1,
-			"lastPush": "2026-12-19T22:50:04Z",
-			"attentionScore": 21.5,
-			"unengagedCount": 4
-		},
-		{
-			"name": "lando/lemp",
-			"description": "The Official LEMP Lando Plugin",
-			"language": "JavaScript",
-			"openIssues": 5,
-			"openPRs": 1,
-			"lastRelease": "2026-12-19T22:52:28Z",
-			"commitsSinceRelease": 1,
-			"lastPush": "2026-12-19T22:52:59Z",
-			"attentionScore": 21.5,
-			"unengagedCount": 4
 		},
 		{
 			"name": "lando/mailpit",
@@ -701,6 +701,18 @@
 			"unengagedCount": 2
 		},
 		{
+			"name": "lando/backdrop",
+			"description": "The Official Backdrop Lando Plugin",
+			"language": "JavaScript",
+			"openIssues": 1,
+			"openPRs": 2,
+			"lastRelease": "2026-12-19T22:41:00Z",
+			"commitsSinceRelease": 1,
+			"lastPush": "2026-12-19T22:44:10Z",
+			"attentionScore": 17,
+			"unengagedCount": 3
+		},
+		{
 			"name": "lando/mean",
 			"description": "The Official MEAN Lando Plugin",
 			"language": "JavaScript",
@@ -713,18 +725,6 @@
 			"unengagedCount": 2
 		},
 		{
-			"name": "lando/backdrop",
-			"description": "The Official Backdrop Lando Plugin",
-			"language": "JavaScript",
-			"openIssues": 1,
-			"openPRs": 2,
-			"lastRelease": "2026-12-19T22:41:00Z",
-			"commitsSinceRelease": 1,
-			"lastPush": "2026-12-19T22:44:10Z",
-			"attentionScore": 16.5,
-			"unengagedCount": 3
-		},
-		{
 			"name": "lando/laravel",
 			"description": "The Official Laravel Lando Plugin",
 			"language": "JavaScript",
@@ -733,7 +733,7 @@
 			"lastRelease": "2026-12-19T22:48:56Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-12-21T06:59:05Z",
-			"attentionScore": 15.5,
+			"attentionScore": 16,
 			"unengagedCount": 2
 		},
 		{
@@ -745,7 +745,7 @@
 			"lastRelease": "2026-12-19T22:48:52Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-12-19T22:49:22Z",
-			"attentionScore": 12.5,
+			"attentionScore": 13,
 			"unengagedCount": 2
 		},
 		{
@@ -757,7 +757,7 @@
 			"lastRelease": "2026-12-19T22:48:58Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-12-19T22:50:19Z",
-			"attentionScore": 10.5,
+			"attentionScore": 11,
 			"unengagedCount": 1
 		},
 		{
@@ -781,7 +781,7 @@
 			"lastRelease": "2026-12-18T21:43:23Z",
 			"commitsSinceRelease": 4,
 			"lastPush": "2026-12-18T23:44:21Z",
-			"attentionScore": 3,
+			"attentionScore": 3.5,
 			"unengagedCount": 0
 		}
 	]
