@@ -1,6 +1,6 @@
 {
 	"meta": {
-		"fetchedAt": "2026-12-26T23:21:21.273Z",
+		"fetchedAt": "2026-12-27T04:03:54.115Z",
 		"repoCount": 65
 	},
 	"items": [
@@ -2820,6 +2820,33 @@
 			"createdAt": "2026-12-19T05:09:31Z",
 			"url": "https://github.com/lando/core/issues/527",
 			"type": "issue"
+		},
+		{
+			"repo": "lando/solr",
+			"number": 86,
+			"title": "Bump @lando/php from 1.12.0 to 1.13.1",
+			"author": "dependabot",
+			"createdAt": "2026-12-23T05:02:14Z",
+			"url": "https://github.com/lando/solr/pull/86",
+			"type": "pr"
+		},
+		{
+			"repo": "lando/mailpit",
+			"number": 65,
+			"title": "Bump @lando/leia from 1.0.0-beta.4 to 2.0.0",
+			"author": "dependabot",
+			"createdAt": "2026-12-23T22:22:46Z",
+			"url": "https://github.com/lando/mailpit/pull/65",
+			"type": "pr"
+		},
+		{
+			"repo": "lando/mailpit",
+			"number": 66,
+			"title": "Bump @lando/core from 3.26.9 to 3.27.0",
+			"author": "dependabot",
+			"createdAt": "2026-12-23T22:23:01Z",
+			"url": "https://github.com/lando/mailpit/pull/66",
+			"type": "pr"
 		}
 	]
 }
