@@ -1,6 +1,6 @@
 {
 	"meta": {
-		"fetchedAt": "2026-12-28T04:33:41.803Z",
+		"fetchedAt": "2026-12-28T15:28:29.222Z",
 		"repoCount": 65
 	},
 	"repos": [
@@ -49,7 +49,7 @@
 			"lastRelease": "2023-06-18T14:17:09Z",
 			"commitsSinceRelease": 16,
 			"lastPush": "2026-12-03T08:19:48Z",
-			"attentionScore": 669,
+			"attentionScore": 669.5,
 			"unengagedCount": 4
 		},
 		{
@@ -73,7 +73,7 @@
 			"lastRelease": "2024-03-28T14:46:49Z",
 			"commitsSinceRelease": 13,
 			"lastPush": "2026-12-03T08:19:07Z",
-			"attentionScore": 524,
+			"attentionScore": 524.5,
 			"unengagedCount": 4
 		},
 		{
@@ -157,7 +157,7 @@
 			"lastRelease": "2025-06-07T14:57:38Z",
 			"commitsSinceRelease": 5,
 			"lastPush": "2025-07-23T20:46:52Z",
-			"attentionScore": 292,
+			"attentionScore": 292.5,
 			"unengagedCount": 2
 		},
 		{
@@ -181,7 +181,7 @@
 			"lastRelease": "2025-12-09T14:17:19Z",
 			"commitsSinceRelease": 25,
 			"lastPush": "2026-12-04T04:38:08Z",
-			"attentionScore": 284.5,
+			"attentionScore": 285,
 			"unengagedCount": 17
 		},
 		{
@@ -217,7 +217,7 @@
 			"lastRelease": "2026-12-19T07:29:42Z",
 			"commitsSinceRelease": 0,
 			"lastPush": "2026-12-19T07:29:42Z",
-			"attentionScore": 267,
+			"attentionScore": 267.5,
 			"unengagedCount": 27
 		},
 		{
@@ -229,7 +229,7 @@
 			"lastRelease": "2026-12-19T07:24:50Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-12-19T07:30:23Z",
-			"attentionScore": 266,
+			"attentionScore": 266.5,
 			"unengagedCount": 52
 		},
 		{
@@ -577,7 +577,7 @@
 			"lastRelease": "2026-12-12T09:23:19Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-12-12T09:23:51Z",
-			"attentionScore": 45.5,
+			"attentionScore": 46,
 			"unengagedCount": 6
 		},
 		{
@@ -613,7 +613,7 @@
 			"lastRelease": "2026-12-12T09:21:49Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-12-23T22:23:00Z",
-			"attentionScore": 27.5,
+			"attentionScore": 28,
 			"unengagedCount": 4
 		},
 		{
@@ -653,6 +653,18 @@
 			"unengagedCount": 4
 		},
 		{
+			"name": "lando/legacy-cli",
+			"description": "The cli part of Lando",
+			"language": "JavaScript",
+			"openIssues": 0,
+			"openPRs": 5,
+			"lastRelease": "2026-12-19T07:29:48Z",
+			"commitsSinceRelease": 0,
+			"lastPush": "2026-12-19T07:29:48Z",
+			"attentionScore": 23.5,
+			"unengagedCount": 3
+		},
+		{
 			"name": "lando/lamp",
 			"description": "The Official LAMP Lando Plugin",
 			"language": "JavaScript",
@@ -677,18 +689,6 @@
 			"unengagedCount": 4
 		},
 		{
-			"name": "lando/legacy-cli",
-			"description": "The cli part of Lando",
-			"language": "JavaScript",
-			"openIssues": 0,
-			"openPRs": 5,
-			"lastRelease": "2026-12-19T07:29:48Z",
-			"commitsSinceRelease": 0,
-			"lastPush": "2026-12-19T07:29:48Z",
-			"attentionScore": 23,
-			"unengagedCount": 3
-		},
-		{
 			"name": "lando/postgres",
 			"description": "The Official Postgres Lando Plugin",
 			"language": "JavaScript",
@@ -698,6 +698,18 @@
 			"commitsSinceRelease": 3,
 			"lastPush": "2026-12-12T07:57:50Z",
 			"attentionScore": 19,
+			"unengagedCount": 2
+		},
+		{
+			"name": "lando/mean",
+			"description": "The Official MEAN Lando Plugin",
+			"language": "JavaScript",
+			"openIssues": 2,
+			"openPRs": 1,
+			"lastRelease": "2026-12-12T07:25:23Z",
+			"commitsSinceRelease": 2,
+			"lastPush": "2026-12-12T07:59:12Z",
+			"attentionScore": 18,
 			"unengagedCount": 2
 		},
 		{
@@ -711,18 +723,6 @@
 			"lastPush": "2026-12-19T22:44:10Z",
 			"attentionScore": 18,
 			"unengagedCount": 3
-		},
-		{
-			"name": "lando/mean",
-			"description": "The Official MEAN Lando Plugin",
-			"language": "JavaScript",
-			"openIssues": 2,
-			"openPRs": 1,
-			"lastRelease": "2026-12-12T07:25:23Z",
-			"commitsSinceRelease": 2,
-			"lastPush": "2026-12-12T07:59:12Z",
-			"attentionScore": 17.5,
-			"unengagedCount": 2
 		},
 		{
 			"name": "lando/laravel",
@@ -764,12 +764,12 @@
 			"name": "lando/platformsh",
 			"description": "The official Upsun integration for Lando",
 			"language": "JavaScript",
-			"openIssues": 2,
+			"openIssues": 3,
 			"openPRs": 1,
 			"lastRelease": "2026-12-19T03:05:23Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-12-25T09:09:54Z",
-			"attentionScore": 8.5,
+			"attentionScore": 9.5,
 			"unengagedCount": 0
 		},
 		{

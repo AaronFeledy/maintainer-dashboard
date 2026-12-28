@@ -4,6 +4,14 @@
 	"language": "JavaScript",
 	"issues": [
 		{
+			"title": "Local build hook writes .environment into the repository root",
+			"author": "AaronFeledy",
+			"labels": [],
+			"createdAt": "2026-12-28T05:25:37Z",
+			"commentCount": 0,
+			"url": "https://github.com/lando/upsun/issues/235"
+		},
+		{
 			"title": "Add support for vault kms service",
 			"author": "pirog",
 			"labels": [
