@@ -4,6 +4,26 @@
 	"language": "JavaScript",
 	"issues": [
 		{
+			"title": "Building a single-version site fails outside a git checkout",
+			"author": "pirog",
+			"labels": [
+				"bug"
+			],
+			"createdAt": "2026-12-29T20:09:40Z",
+			"commentCount": 2,
+			"url": "https://github.com/lando/vitepress-theme-default-plus/issues/107"
+		},
+		{
+			"title": "Sponsors breaks server rendering when the site resolves js-yaml v5",
+			"author": "pirog",
+			"labels": [
+				"bug"
+			],
+			"createdAt": "2026-12-29T20:09:18Z",
+			"commentCount": 2,
+			"url": "https://github.com/lando/vitepress-theme-default-plus/issues/106"
+		},
+		{
 			"title": "Revert to origenal color scheme",
 			"author": "A53o",
 			"labels": [],
@@ -94,7 +114,22 @@
 			"url": "https://github.com/lando/vitepress-theme-default-plus/issues/2"
 		}
 	],
-	"pullRequests": [],
+	"pullRequests": [
+		{
+			"title": "#107: tolerate missing Git history in single-version builds",
+			"author": "smutlord",
+			"createdAt": "2026-12-29T20:48:07Z",
+			"reviewCount": 2,
+			"url": "https://github.com/lando/vitepress-theme-default-plus/pull/109"
+		},
+		{
+			"title": "Fix Sponsors SSR with js-yaml v5",
+			"author": "smutlord",
+			"createdAt": "2026-12-29T20:45:59Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/vitepress-theme-default-plus/pull/108"
+		}
+	],
 	"releases": [
 		{
 			"tagName": "v1.2.0",
