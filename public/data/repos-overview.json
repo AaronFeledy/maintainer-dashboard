@@ -1,6 +1,6 @@
 {
 	"meta": {
-		"fetchedAt": "2026-12-29T23:00:43.463Z",
+		"fetchedAt": "2026-12-30T04:46:49.501Z",
 		"repoCount": 65
 	},
 	"repos": [
@@ -85,7 +85,7 @@
 			"lastRelease": "2024-07-22T23:08:21Z",
 			"commitsSinceRelease": 7,
 			"lastPush": "2026-06-24T17:55:59Z",
-			"attentionScore": 449.5,
+			"attentionScore": 450,
 			"unengagedCount": 1
 		},
 		{
@@ -205,7 +205,7 @@
 			"lastRelease": "2025-07-19T00:12:10Z",
 			"commitsSinceRelease": 14,
 			"lastPush": "2026-09-13T07:35:25Z",
-			"attentionScore": 277,
+			"attentionScore": 277.5,
 			"unengagedCount": 1
 		},
 		{
@@ -313,7 +313,7 @@
 			"lastRelease": "2025-12-06T00:13:54Z",
 			"commitsSinceRelease": 5,
 			"lastPush": "2026-12-12T07:57:03Z",
-			"attentionScore": 199,
+			"attentionScore": 199.5,
 			"unengagedCount": 1
 		},
 		{
@@ -397,7 +397,7 @@
 			"lastRelease": "2026-02-23T04:24:29Z",
 			"commitsSinceRelease": 7,
 			"lastPush": "2026-07-31T22:13:36Z",
-			"attentionScore": 181.5,
+			"attentionScore": 182,
 			"unengagedCount": 6
 		},
 		{
@@ -409,7 +409,7 @@
 			"lastRelease": "2026-01-23T00:47:12Z",
 			"commitsSinceRelease": 13,
 			"lastPush": "2026-10-08T07:23:37Z",
-			"attentionScore": 170,
+			"attentionScore": 170.5,
 			"unengagedCount": 0
 		},
 		{
@@ -433,7 +433,7 @@
 			"lastRelease": "2026-02-23T00:37:20Z",
 			"commitsSinceRelease": 7,
 			"lastPush": "2026-07-30T13:54:02Z",
-			"attentionScore": 159.5,
+			"attentionScore": 160,
 			"unengagedCount": 1
 		},
 		{
@@ -445,7 +445,7 @@
 			"lastRelease": "2026-03-08T02:17:59Z",
 			"commitsSinceRelease": 4,
 			"lastPush": "2026-09-21T01:03:10Z",
-			"attentionScore": 158,
+			"attentionScore": 158.5,
 			"unengagedCount": 2
 		},
 		{
@@ -461,18 +461,6 @@
 			"unengagedCount": 1
 		},
 		{
-			"name": "lando/vitepress-theme-default-plus",
-			"description": "The VitePress Default Theme with a little more POWAH",
-			"language": "JavaScript",
-			"openIssues": 13,
-			"openPRs": 2,
-			"lastRelease": "2026-07-30T02:38:21Z",
-			"commitsSinceRelease": 2,
-			"lastPush": "2026-12-29T21:03:26Z",
-			"attentionScore": 117,
-			"unengagedCount": 8
-		},
-		{
 			"name": "lando/blog",
 			"description": "Lando's Blog Subsite",
 			"language": "Vue",
@@ -483,6 +471,18 @@
 			"lastPush": "2026-07-20T08:16:48Z",
 			"attentionScore": 111.5,
 			"unengagedCount": 4
+		},
+		{
+			"name": "lando/vitepress-theme-default-plus",
+			"description": "The VitePress Default Theme with a little more POWAH",
+			"language": "JavaScript",
+			"openIssues": 11,
+			"openPRs": 0,
+			"lastRelease": "2026-07-30T02:38:21Z",
+			"commitsSinceRelease": 4,
+			"lastPush": "2026-12-29T23:53:20Z",
+			"attentionScore": 111.5,
+			"unengagedCount": 8
 		},
 		{
 			"name": "lando/website",
@@ -505,7 +505,7 @@
 			"lastRelease": "2026-08-13T23:56:26Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-11-12T06:53:37Z",
-			"attentionScore": 102.5,
+			"attentionScore": 103,
 			"unengagedCount": 7
 		},
 		{
@@ -529,7 +529,7 @@
 			"lastRelease": "2026-07-03T03:40:07Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-07-27T04:14:49Z",
-			"attentionScore": 100.5,
+			"attentionScore": 101,
 			"unengagedCount": 2
 		},
 		{
@@ -541,7 +541,7 @@
 			"lastRelease": "2026-12-19T23:18:32Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-12-24T21:55:06Z",
-			"attentionScore": 67.5,
+			"attentionScore": 68,
 			"unengagedCount": 13
 		},
 		{
@@ -629,6 +629,18 @@
 			"unengagedCount": 4
 		},
 		{
+			"name": "lando/mysql",
+			"description": "The Official MySQL Lando Plugin",
+			"language": "JavaScript",
+			"openIssues": 6,
+			"openPRs": 1,
+			"lastRelease": "2026-12-12T04:02:00Z",
+			"commitsSinceRelease": 3,
+			"lastPush": "2026-12-12T07:54:47Z",
+			"attentionScore": 26,
+			"unengagedCount": 3
+		},
+		{
 			"name": "lando/drupal",
 			"description": "The Official Drupal Lando plugin",
 			"language": "JavaScript",
@@ -639,18 +651,6 @@
 			"lastPush": "2026-12-19T22:45:39Z",
 			"attentionScore": 26,
 			"unengagedCount": 4
-		},
-		{
-			"name": "lando/mysql",
-			"description": "The Official MySQL Lando Plugin",
-			"language": "JavaScript",
-			"openIssues": 6,
-			"openPRs": 1,
-			"lastRelease": "2026-12-12T04:02:00Z",
-			"commitsSinceRelease": 3,
-			"lastPush": "2026-12-12T07:54:47Z",
-			"attentionScore": 25.5,
-			"unengagedCount": 3
 		},
 		{
 			"name": "lando/lamp",
@@ -697,7 +697,7 @@
 			"lastRelease": "2026-12-12T04:02:00Z",
 			"commitsSinceRelease": 3,
 			"lastPush": "2026-12-12T07:57:50Z",
-			"attentionScore": 19.5,
+			"attentionScore": 20,
 			"unengagedCount": 2
 		},
 		{
@@ -769,7 +769,7 @@
 			"lastRelease": "2026-12-19T03:05:23Z",
 			"commitsSinceRelease": 1,
 			"lastPush": "2026-12-25T09:09:54Z",
-			"attentionScore": 10,
+			"attentionScore": 10.5,
 			"unengagedCount": 0
 		},
 		{
