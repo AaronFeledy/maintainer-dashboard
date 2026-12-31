@@ -1,6 +1,6 @@
 {
 	"meta": {
-		"fetchedAt": "2026-12-30T20:30:57.644Z",
+		"fetchedAt": "2026-12-31T02:06:14.953Z",
 		"repoCount": 65
 	},
 	"items": [
@@ -1667,15 +1667,6 @@
 			"author": "AaronFeledy",
 			"createdAt": "2025-12-31T22:12:24Z",
 			"url": "https://github.com/lando/run-leia-action/pull/13",
-			"type": "pr"
-		},
-		{
-			"repo": "lando/setup-lando",
-			"number": 108,
-			"title": "fix: Compare versions in the right order so that lando setup is run if it is set and we are >= 3.24 and the -slim versions do not exist anymore",
-			"author": "florianPat",
-			"createdAt": "2026-01-02T14:56:23Z",
-			"url": "https://github.com/lando/setup-lando/pull/108",
 			"type": "pr"
 		},
 		{

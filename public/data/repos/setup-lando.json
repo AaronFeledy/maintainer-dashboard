@@ -154,13 +154,6 @@
 			"url": "https://github.com/lando/setup-lando/pull/121"
 		},
 		{
-			"title": "fix: Compare versions in the right order so that lando setup is run if it is set and we are >= 3.24 and the -slim versions do not exist anymore",
-			"author": "florianPat",
-			"createdAt": "2026-01-02T14:56:23Z",
-			"reviewCount": 1,
-			"url": "https://github.com/lando/setup-lando/pull/108"
-		},
-		{
 			"title": "Generate exe from ps1 in GHA",
 			"author": "AaronFeledy",
 			"createdAt": "2024-04-21T20:47:45Z",
