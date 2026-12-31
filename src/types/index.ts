@@ -44,6 +44,8 @@ export interface RepoOverview {
 	commitsSinceRelease: number;
 	lastPush: string;
 	attentionScore: number;
+	comparisonKnown?: boolean;
+	ci?: string;
 	unengagedCount: number;
 }
 

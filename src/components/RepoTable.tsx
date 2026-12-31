@@ -72,7 +72,7 @@ const columns = [
 		cell: (info) => (
 			<Link
 				to="/repo/$name"
-				params={{ name: info.getValue() }}
+				params={{ name: info.getValue().replace(/^lando\//, "") }}
 				class="font-semibold text-accent-fg no-underline hover:underline"
 			>
 				{info.getValue()}
@@ -113,10 +113,10 @@ const columns = [
 		),
 	}),
 	columnHelper.accessor("commitsSinceRelease", {
-		header: "Commits Since Release",
+		header: "Unreleased",
 		cell: (info) => (
 			<span class="flex items-center tabular-nums">
-				{info.getValue()}
+				{info.row.original.comparisonKnown === false ? "—" : info.getValue()}
 				<Show when={info.getValue() > thresholds.commitRedFlag}>
 					<WarningBadge />
 				</Show>
@@ -131,14 +131,30 @@ const columns = [
 			</span>
 		),
 	}),
+	columnHelper.accessor("ci", {
+		header: "Checks",
+		cell: (info) => (
+			<span
+				class={
+					info.getValue() === "SUCCESS"
+						? "text-success-fg"
+						: ["FAILURE", "ERROR"].includes(info.getValue() || "")
+							? "text-danger-fg"
+							: "text-fg-muted"
+				}
+			>
+				{info.getValue() === "UNKNOWN" ? "—" : info.getValue() || "—"}
+			</span>
+		),
+	}),
 	columnHelper.accessor("attentionScore", {
 		header: "Attention Score",
 		cell: (info) => {
 			const score = info.getValue();
 			const colorClass =
-				score >= 100
+				score >= 35
 					? "text-danger-fg font-bold"
-					: score >= 50
+					: score >= 15
 						? "text-attention-fg font-semibold"
 						: "text-fg-default font-medium";
 			return <span class={`tabular-nums ${colorClass}`}>{score}</span>;
@@ -148,7 +164,7 @@ const columns = [
 
 export default function RepoTable() {
 	const query = useReposOverview();
-	const search = useSearch({ from: "/" });
+	const search = useSearch({ strict: false });
 	const [sorting, setSorting] = createSignal<SortingState>([
 		{ id: "attentionScore", desc: true },
 	]);

@@ -30,3 +30,6 @@ A SolidJS + TanStack web dashboard for monitoring GitHub repository health acros
 4. **Show callbacks:** `{(val) => ...}` — `val` is accessor, call `val()`
 5. **Table data:** Use getter `get data() {}` for reactive updates
 6. **Import sorting:** Biome auto-sorts; don't manually order
+
+7. **Two modes:** Vite/Netlify load the public workbench snapshot; only `bun run workbench` on localhost:4178 streams live GitHub data. Check both modes after changing asset loading: the local server has its own CSP and must allow Vite’s same-origin CSS.
+8. **Separate checks:** `bun run build` bundles with Vite but does not typecheck. Run `bunx tsc --noEmit` separately. Keep partial batches out of history and never include local notes or the SQLite store in public artifacts.

@@ -1,6 +1,6 @@
 # Lando Maintainer Dashboard
 
-A dashboard for [Lando](https://github.com/lando) maintainers to monitor repository health, surface unengaged issues and PRs, and triage across the lando GitHub organization.
+A dashboard for [Lando](https://github.com/lando) maintainers to monitor repository health, surface unengaged issues and PRs, and triage across the Lando GitHub organization. Today prioritizes first replies and recommended actions; Fleet retains the original sortable overview and per-repository drilldowns.
 
 ## Tech Stack
 
@@ -19,95 +19,51 @@ A dashboard for [Lando](https://github.com/lando) maintainers to monitor reposit
 
 ### Prerequisites
 
-- [Bun](https://bun.sh/) installed (v1.0+)
+- [Bun](https://bun.sh/) and Node 24+ (the live service and history tests use built-in SQLite).
+- For a fresh GitHub sync: Python 3.11+ and an authenticated GitHub CLI (`gh auth status`). No additional Python packages. Static browsing does not require authentication.
 
 ### Setup
 
 ```bash
-bun install
-bun run dev
+bun install --frozen-lockfile
+bun run workbench
 ```
 
-The dev server starts on [http://localhost:3000](http://localhost:3000).
+Open [http://localhost:4178](http://localhost:4178) for the live app. It serves the production build on loopback only. Rebuild after UI changes. Use `bun run dev` at [http://localhost:3000](http://localhost:3000) for Vite hot reload against the checked-in static snapshot. The Netlify build requires no live API or browser-side credentials.
 
 ## Available Scripts
 
 | Script | Command | Description |
 |--------|---------|-------------|
+| `workbench` | `bun run workbench` | Build and start live mode on port 4178 |
+| `snapshot` | `bun run snapshot` | Fetch public data and update `public/data/workbench.json` |
+| `export` | `bun run export` | Save the local snapshot and app as `lando-workbench.html` |
 | `dev` | `bun run dev` | Start Vite dev server on port 3000 |
-| `build` | `bun run build` | Production build to `dist/` (also runs typecheck) |
+| `build` | `bun run build` | Production build to `dist/` |
 | `preview` | `bun run preview` | Preview the production build locally |
 | `check` | `bun run check` | Run Biome lint + format checks |
 | `test` | `bun run test` | Run Vitest tests |
 | `lint` | `bun run lint` | Run Biome linter only |
 | `format` | `bun run format` | Run Biome formatter only |
 
-**Quality gate:** All commits should pass `bun run build && bun run check`.
+**Quality gate:** `bun run build && bun run check`. Also run `bunx tsc --noEmit`, `bun run test` and `python3 -B -m unittest discover -s scripts/workbench`.
 
-## Project Structure
+## Using the dashboard
 
-```
-src/
-  components/          UI components (PascalCase.tsx)
-    RepoTable.tsx        Sortable repo overview table with red-flag indicators
-    RepoFilters.tsx      Search, filter toggles, and language dropdown
-    UrgentFeed.tsx       Unengaged issues/PRs feed with filter tabs
-  config/
-    thresholds.ts        Red-flag thresholds and attention score weights
-  queries/
-    repos.ts             TanStack Query hooks for loading pre-fetched JSON data
-  routes/
-    overview.tsx         Homepage: urgent feed + repo table
-    repo-detail.tsx      Per-repo detail page: issues, PRs, releases
-  types/
-    index.ts             Shared TypeScript interfaces (RepoOverview, UrgentItem, etc.)
-  index.tsx              App entry point
-  router.tsx             TanStack Router configuration
-  styles.css             Tailwind CSS entry with GitHub theme tokens
-scripts/
-  fetch-github-data.ts   GitHub GraphQL data fetcher (run by CI)
-public/data/             Pre-fetched JSON data (served at /data/)
-  repos-overview.json    All repos with stats and attention scores
-  urgent-items.json      Unengaged issues and PRs
-  repos/{name}.json      Per-repo detail data (issues, PRs, releases)
-```
+- **Today** shows new community issues and PRs awaiting a first maintainer comment or review in the previous seven days, including drafts and failing PRs. Bots, maintainer authors and unknown histories are not counted. Critical regressions come before first replies, then pins and score. Click a score to inspect the evidence. Manage profiles, private notes, waiting, snoozes and acknowledgements locally. The original `lando.attention.v1.` browser preferences work on the same origin. They are not exported.
+- **Fleet** (`/fleet`) keeps URL-backed search, language, red flag and unengaged filters, sortable repository columns, health and default scores. `/repo/php`, `/repo/php/issues` and `/repo/php/prs` are example detail routes. The older `/?search=php` link also opens the overview. **Unengaged** (`/urgent`) is the older backlog, separate from the first-reply window.
+- **PRs**, **Issues** and **Releases** provide searchable organization-wide views. **Campaigns** groups cross-repository changes by shared package target, action update, matching title or release failure. These are investigation leads, not proof of a common cause. npm checks distinguish a published version from an unsuccessful workflow.
+- **History** compares observations, not every GitHub event. Queue exits need not be merges or closures. The same default scoring rules are used at both ends. In live mode up to 1,000 observations or 90 days are kept in `tmp/workbench/history.sqlite`; no browser-local notes are stored there. Static generation retains up to 90 trend points and compares to the previous feed. Only successful, complete snapshots enter history.
 
-## Data Pipeline
+## Data pipeline
 
-Dashboard data is pre-fetched via a GitHub Actions workflow rather than querying the API at runtime:
+`src/workbench/attention.js` is shared by the UI and history calculations. Default weights are 35 release / 25 PR / 25 issue / 15 health. Profiles reduce release noise for legacy projects and sites. Unreleased commits require a stable tag and verified release branch. Commit subjects estimate maintenance and fix types. Missing evidence is not a successful check. The coverage panel describes collection limits.
 
-1. **GitHub Actions** runs `scripts/fetch-github-data.ts` every 2 hours (configurable via cron in `.github/workflows/fetch-data.yml`)
-2. The script queries the GitHub GraphQL API for all non-archived repos in the `lando` org
-3. Data is written to `public/data/*.json` and committed back to the repository
-4. Vite serves `public/` at the site root, so data is available at `/data/repos-overview.json`, etc.
+**Live:** `scripts/workbench/server.mjs` serves `dist/`, returns cached data immediately, and streams fresh activity, backlog, release and publication phases on demand. The cache is valid for 15 minutes, with a 30-second refresh cooldown. Clients share an in-flight collector. Only final validated data replaces `tmp/workbench/data.json`. A connection failure preserves the last good snapshot. Browser-local editors can defer updates. Export downloads a single HTML file with public data and hash navigation; it never refreshes.
 
-### What the script collects
+**Static:** `.github/workflows/fetch-data.yml` runs every two hours or manually. GitHub CLI uses the workflow token to read public, non-archived Lando repositories. `scripts/workbench/snapshot.mjs` creates the portable JSON feed from the same Python collector used locally. The workflow commits public data only. Reloading a static site reads that published feed, not the live GitHub API. No SQLite file or credentials are deployed.
 
-- **Repo overview:** name, description, language, open issues/PRs, latest release, commits since release, attention score
-- **Urgent items:** open issues with 0 comments and open PRs with 0 reviews older than 3 days
-- **Per-repo detail:** open issues (with labels, comment count), open PRs (with review count), last 5 releases
-
-### Environment Variables
-
-| Variable | Required | Description |
-|----------|----------|-------------|
-| `GITHUB_TOKEN` | Yes (for data fetching) | GitHub personal access token or `secrets.GITHUB_TOKEN` in CI. Needs read access to the `lando` org repos. |
-
-To run the fetch script locally:
-
-```bash
-GITHUB_TOKEN=ghp_your_token_here bun scripts/fetch-github-data.ts
-```
-
-## Features
-
-- **Urgent items feed** -- surfaces issues and PRs with no maintainer engagement, sorted oldest-first
-- **Sortable repo table** -- all repos at a glance with open issues, PRs, release info, and attention scores
-- **Red-flag indicators** -- visual warnings when repos exceed configurable thresholds (e.g., >20 open issues, >5 open PRs, >180 days since release)
-- **Attention scoring** -- weighted formula to prioritize repos needing attention: `openIssues * 1 + openPRs * 2 + daysSinceRelease * 0.5 + unengagedCount * 3`
-- **Search and filters** -- text search, red-flag filter, unengaged filter, and language dropdown with URL-persisted state
-- **Repo detail pages** -- drill into any repo to see its open issues, PRs, and recent releases
-- **GitHub-style theming** -- light and dark mode that follows system preference
+**Compatibility:** `src/workbench/project.ts` derives the original table, urgent list and detail schemas from this single snapshot. The prior `scripts/fetch-github-data.ts`, registry and per-repository JSON files remain for legacy use and static fallback; they are not the primary feed. Running the legacy script alone does not refresh Today.
 
 ## Deployment
 
@@ -119,7 +75,7 @@ The dashboard is deployed as a static site on Netlify. Configuration is in `netl
 
 ## Configuration
 
-Thresholds and weights are centralized in `src/config/thresholds.ts`:
+Fleet thresholds are defined in `src/config/thresholds.ts`; personal scoring weights are adjustable on Today:
 
 | Setting | Default | Description |
 |---------|---------|-------------|

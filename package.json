@@ -4,6 +4,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite dev --port 3000",
+    "workbench": "bun run build && node scripts/workbench/server.mjs",
+    "snapshot": "WORKBENCH_FILE=tmp/workbench/data.json python3 -B scripts/workbench/collect.py && node scripts/workbench/snapshot.mjs",
+    "export": "bun run build && node scripts/workbench/server.mjs export",
     "build": "vite build",
     "preview": "vite preview",
     "test": "vitest run",
