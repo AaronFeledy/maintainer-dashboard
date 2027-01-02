@@ -53,7 +53,7 @@ export default function UrgentListPage() {
 	return (
 		<div class="mx-auto max-w-4xl px-4 py-6 sm:px-6 lg:px-8">
 			<Link
-				to="/"
+				to="/fleet"
 				class="mb-4 inline-flex items-center gap-1 text-sm text-accent-fg no-underline hover:underline"
 			>
 				&larr; Back to overview
@@ -86,7 +86,7 @@ export default function UrgentListPage() {
 										<div class="flex items-center gap-2">
 											<Link
 												to="/repo/$name"
-												params={{ name: item.repo }}
+												params={{ name: item.repo.replace(/^lando\//, "") }}
 												class="text-xs font-semibold text-fg-muted hover:text-accent-fg hover:underline"
 											>
 												{item.repo}

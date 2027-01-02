@@ -4,7 +4,7 @@ import { useReposOverview } from "../queries/repos";
 import type { OverviewSearch } from "../router";
 
 export default function RepoFilters() {
-	const search = useSearch({ from: "/" });
+	const search = useSearch({ strict: false });
 	const navigate = useNavigate();
 	const query = useReposOverview();
 
@@ -36,11 +36,11 @@ export default function RepoFilters() {
 		if (next.unengaged) clean.unengaged = true;
 		if (next.language) clean.language = next.language;
 
-		navigate({ to: "/", search: clean });
+		navigate({ to: "/fleet", search: clean });
 	}
 
 	function clearAll() {
-		navigate({ to: "/", search: {} });
+		navigate({ to: "/fleet", search: {} });
 	}
 
 	const hasActiveFilters = createMemo(() => {

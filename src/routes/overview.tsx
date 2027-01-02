@@ -24,7 +24,7 @@ export default function OverviewPage() {
 	return (
 		<div class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
 			<div class="mb-6 flex items-center justify-between border-b border-border-muted pb-4">
-				<h1 class="text-2xl font-bold text-fg-default">Lando Dashboard</h1>
+				<h1 class="text-2xl font-bold text-fg-default">Repository fleet</h1>
 				<Show when={query.data?.meta.fetchedAt}>
 					{(fetchedAt) => (
 						<span class="inline-flex items-center gap-1.5 rounded-full border border-border-default bg-canvas-subtle px-3 py-1 text-xs text-fg-muted">

@@ -29,7 +29,7 @@ export default function RepoDetailPage() {
 	return (
 		<div class="mx-auto max-w-5xl px-4 py-6 sm:px-6 lg:px-8">
 			<Link
-				to="/"
+				to="/fleet"
 				class="mb-4 inline-flex items-center gap-1 text-sm text-accent-fg no-underline hover:underline"
 			>
 				&larr; Back to overview

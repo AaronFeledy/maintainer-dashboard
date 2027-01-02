@@ -1,5 +1,8 @@
 import { createQuery } from "@tanstack/solid-query";
+import { createMemo } from "solid-js";
 import type { DataMeta, RepoDetail, RepoOverview, UrgentItem } from "../types";
+import { busy, snapshot } from "../workbench/feed";
+import { detail, overview } from "../workbench/project";
 
 interface ReposOverviewResponse {
 	meta: DataMeta;
@@ -11,8 +14,29 @@ interface UrgentItemsResponse {
 	items: UrgentItem[];
 }
 
+const summary = createMemo(() => {
+	const d = snapshot();
+	return d ? overview(d) : undefined;
+});
+function combined<T>(
+	legacy: { data: T | undefined; isLoading: boolean; error: Error | null },
+	latest: () => T | undefined,
+) {
+	return {
+		get data() {
+			return latest() ?? legacy.data;
+		},
+		get isLoading() {
+			return !latest() && (busy() || legacy.isLoading);
+		},
+		get error() {
+			return latest() ? null : legacy.error;
+		},
+	};
+}
 export function useReposOverview() {
-	return createQuery(() => ({
+	const query = createQuery(() => ({
+		enabled: !snapshot() && !busy(),
 		queryKey: ["repos-overview"],
 		queryFn: async (): Promise<ReposOverviewResponse> => {
 			const res = await fetch("/data/repos-overview.json");
@@ -21,10 +45,12 @@ export function useReposOverview() {
 		},
 		staleTime: 5 * 60 * 1000,
 	}));
+	return combined<ReposOverviewResponse>(query, summary);
 }
 
 export function useUrgentItems() {
-	return createQuery(() => ({
+	const query = createQuery(() => ({
+		enabled: !snapshot() && !busy(),
 		queryKey: ["urgent-items"],
 		queryFn: async (): Promise<UrgentItemsResponse> => {
 			const res = await fetch("/data/urgent-items.json");
@@ -33,6 +59,7 @@ export function useUrgentItems() {
 		},
 		staleTime: 5 * 60 * 1000,
 	}));
+	return combined<UrgentItemsResponse>(query, summary);
 }
 
 // Extract short name from full name (e.g., "lando/php" -> "php")
@@ -42,15 +69,22 @@ function getShortName(fullName: string): string {
 }
 
 export function useRepoDetail(name: () => string) {
-	return createQuery(() => ({
+	const query = createQuery(() => ({
+		enabled: !snapshot() && !busy(),
 		queryKey: ["repo-detail", name()],
 		queryFn: async (): Promise<RepoDetail> => {
 			const shortName = getShortName(name());
+			if (!/^[a-zA-Z0-9._-]+$/.test(shortName))
+				throw new Error("Invalid repository");
 			const res = await fetch(`/data/repos/${shortName}.json`);
 			if (!res.ok) throw new Error(`Failed to fetch repo detail: ${name()}`);
 			return res.json();
 		},
 		staleTime: 5 * 60 * 1000,
-		enabled: !!name(),
 	}));
+	const current = createMemo(() => {
+		const d = snapshot();
+		return d ? detail(d, name()) : undefined;
+	});
+	return combined<RepoDetail>(query, current);
 }

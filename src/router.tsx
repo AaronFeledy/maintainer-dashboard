@@ -1,23 +1,52 @@
 import {
+	createHashHistory,
 	createRootRoute,
 	createRoute,
 	createRouter,
-	Outlet,
+	useSearch,
 } from "@tanstack/solid-router";
+import { Show } from "solid-js";
+import Shell from "./components/Shell";
 import OverviewPage from "./routes/overview";
 import RepoDetailPage from "./routes/repo-detail";
 import RepoIssuesPage from "./routes/repo-issues";
 import RepoPRsPage from "./routes/repo-prs";
 import UrgentListPage from "./routes/urgent";
+import Workbench, { type View } from "./routes/workbench";
+import { offline } from "./workbench/feed";
 
-const rootRoute = createRootRoute({
-	component: () => (
-		<div class="min-h-screen bg-canvas-subtle">
-			<Outlet />
-		</div>
-	),
-});
-
+const rootRoute = createRootRoute({ component: Shell });
+function Home() {
+	const params = useSearch({ from: "/" });
+	return (
+		<HomeView
+			showFleet={
+				!!(
+					params().search ||
+					params().redFlags ||
+					params().language ||
+					params().unengaged
+				)
+			}
+		/>
+	);
+}
+function HomeView(props: { showFleet: boolean }) {
+	return (
+		<Show when={props.showFleet} fallback={<Workbench view="today" />}>
+			<OverviewPage />
+		</Show>
+	);
+}
+const workRoutes = (
+	["campaigns", "history", "issues", "pulls", "releases"] as View[]
+).map((view) =>
+	createRoute({
+		getParentRoute: () => rootRoute,
+		path: `/${view}`,
+		component: () => <Workbench view={view} />,
+	}),
+);
 export interface OverviewSearch {
 	search?: string;
 	redFlags?: boolean;
@@ -25,9 +54,15 @@ export interface OverviewSearch {
 	language?: string;
 }
 
-const overviewRoute = createRoute({
+const homeRoute = createRoute({
 	getParentRoute: () => rootRoute,
 	path: "/",
+	component: Home,
+	validateSearch: (q: Record<string, unknown>) => q as OverviewSearch,
+});
+const overviewRoute = createRoute({
+	getParentRoute: () => rootRoute,
+	path: "/fleet",
 	component: OverviewPage,
 	validateSearch: (input: Record<string, unknown>): OverviewSearch => ({
 		search: typeof input.search === "string" ? input.search : undefined,
@@ -91,6 +126,8 @@ const repoPRsRoute = createRoute({
 });
 
 const routeTree = rootRoute.addChildren([
+	homeRoute,
+	...workRoutes,
 	overviewRoute,
 	repoDetailRoute,
 	urgentRoute,
@@ -98,7 +135,10 @@ const routeTree = rootRoute.addChildren([
 	repoPRsRoute,
 ]);
 
-export const router = createRouter({ routeTree });
+export const router = createRouter({
+	routeTree,
+	history: offline ? createHashHistory() : undefined,
+});
 
 declare module "@tanstack/solid-router" {
 	interface Register {

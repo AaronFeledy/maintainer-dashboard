@@ -13,3 +13,7 @@ count.txt
 todos.json
 .agents/
 tmp/
+/scripts/workbench/data.json
+/scripts/workbench/__pycache__/
+/lando-workbench.html
+/public/data/workbench.json.tmp

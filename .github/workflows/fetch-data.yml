@@ -21,10 +21,15 @@ jobs:
       - name: Install dependencies
         run: bun install --frozen-lockfile
 
-      - name: Fetch GitHub data
-        run: bun scripts/fetch-github-data.ts
+      - name: Setup Node for snapshot history
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Fetch public GitHub data and generate the static dashboard snapshot
+        run: bun run snapshot
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit updated data
         run: |
