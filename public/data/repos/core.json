@@ -463,6 +463,111 @@
 	],
 	"pullRequests": [
 		{
+			"title": "test: Cover untested parts and make the CI stricter",
+			"author": "florianPat",
+			"createdAt": "2027-01-01T23:43:06Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/core/pull/545"
+		},
+		{
+			"title": "chore(deps): Update to Node 24 and upgrade the CLI dependencies",
+			"author": "florianPat",
+			"createdAt": "2027-01-01T23:42:59Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/core/pull/544"
+		},
+		{
+			"title": "feat(cli): Add a ci mode and harden caches, logs and crash reports",
+			"author": "florianPat",
+			"createdAt": "2027-01-01T23:42:53Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/core/pull/543"
+		},
+		{
+			"title": "feat(db): Add db shortcut, import and export commands",
+			"author": "florianPat",
+			"createdAt": "2027-01-01T23:42:46Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/core/pull/542"
+		},
+		{
+			"title": "feat(tooling): Add _init and lando services and pass args literally",
+			"author": "florianPat",
+			"createdAt": "2027-01-01T23:42:39Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/core/pull/541"
+		},
+		{
+			"title": "fix(v3): Run builds, entrypoints and healthchecks reliably",
+			"author": "florianPat",
+			"createdAt": "2027-01-01T23:42:32Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/core/pull/540"
+		},
+		{
+			"title": "feat(compose): Improve the support for services from compose files",
+			"author": "florianPat",
+			"createdAt": "2027-01-01T23:42:24Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/core/pull/539"
+		},
+		{
+			"title": "feat(engine): Follow DOCKER_HOST and docker contexts",
+			"author": "florianPat",
+			"createdAt": "2027-01-01T23:42:18Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/core/pull/538"
+		},
+		{
+			"title": "feat(plugins): Use the npmrc auth and only replace complete plugins",
+			"author": "florianPat",
+			"createdAt": "2027-01-01T23:42:10Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/core/pull/537"
+		},
+		{
+			"title": "feat(env): Pass host environment variables to services and the CLI",
+			"author": "florianPat",
+			"createdAt": "2027-01-01T23:42:02Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/core/pull/536"
+		},
+		{
+			"title": "feat(ssh): Add nativeSsh to use ssh in services like on the host",
+			"author": "florianPat",
+			"createdAt": "2027-01-01T23:41:55Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/core/pull/535"
+		},
+		{
+			"title": "feat(wsl): Resolve host.lando.internal and Docker inside WSL",
+			"author": "florianPat",
+			"createdAt": "2027-01-01T23:41:48Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/core/pull/534"
+		},
+		{
+			"title": "feat(proxy): Add proxy options and handle parallel starts",
+			"author": "florianPat",
+			"createdAt": "2027-01-01T23:41:42Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/core/pull/533"
+		},
+		{
+			"title": "fix(init): Keep Landofile imports and handle remote sources safely",
+			"author": "florianPat",
+			"createdAt": "2027-01-01T23:41:35Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/core/pull/532"
+		},
+		{
+			"title": "fix(setup): Make setup and CA installation more reliable",
+			"author": "florianPat",
+			"createdAt": "2027-01-01T23:41:24Z",
+			"reviewCount": 0,
+			"url": "https://github.com/lando/core/pull/531"
+		},
+		{
 			"title": "fix: report executable verification spawn failures",
 			"author": "AaronFeledy",
 			"createdAt": "2026-12-10T02:43:41Z",
